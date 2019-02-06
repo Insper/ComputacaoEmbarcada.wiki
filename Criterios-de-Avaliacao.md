@@ -2,15 +2,15 @@
 
 Ao longo do semestre serão utilizados diversos mecanismos de avaliação, sendo eles:
 
-- Mutirão C    - MC
-- Autoavaliação - AU
-- APS - APS
-- Avaliações prática - AP
-    - Quiz - AP-Q
-    - Implementação - AP-I
-- Projetos - PR
-    - Implementação - PR-I
-    - Documentação - PR-D
+- Mutirão C    - `MC`
+- Autoavaliação - `AU`
+- APS - `APS`
+- Avaliações prática - `AP` 
+    - Quiz - `AP-Q`
+    - Implementação - `AP-I`
+- Projetos - `PR`
+    - Implementação - `PR-I`
+    - Documentação - `PR-D`
 
 Cada método de avaliação testa um grupo de objetivo de aprendizagem da disciplina. 
 
