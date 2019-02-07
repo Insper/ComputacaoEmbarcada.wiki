@@ -1,6 +1,5 @@
 - [Objetivos de Aprendizagem](Objetivos-de-Aprendizagem)
 - [Critérios de Avaliação](Criterios-de-Avaliacao)
-
 - [Infraestrutura](Softwares)
 - [SAME70-XPLD](Kit-de-desenvolvimento)
 - [Exemplos](https://github.com/Insper/SAME70-examples)
