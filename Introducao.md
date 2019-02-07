@@ -25,7 +25,7 @@ Periféricos são pequenos dispositivos eletrônicos que junto com a unidade de 
 
 A boa utilização dos periféricos torna o código mais robusto e permite a otimização da utilização do processamento do microcontrolador, um mau uso desses periféricos pode tornar o projeto inviável, mesmo com o melhor processador do mercado. Fig. [fig:cortexE70] ilustra a arquitetura interna do microcontrolador SAM-E70, e seus periféricos.
 
-![](imgs/IOs/samE70.png)
+![](imgs/IOs/cortexE70.png)
 
 ## SAM-E70-XPLD hardware
 
