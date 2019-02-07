@@ -58,8 +58,8 @@ A entrega final deverá ser um sistema embarcado que via a adição de um [`buzz
     - Sistema reproduz duas músicas;
     - Botão de inicio;
     - Botão de seleção música;
-    - Música inteligível (da para saber qual é a música);
 - C
+    - Música inteligível (da para saber qual é a música);
     - Apenas um item da rubrica B faltando/ não funcionando.
 - D
     - Dois itens da rubrica B faltando/ não funcionando.
