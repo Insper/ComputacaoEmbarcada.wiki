@@ -7,7 +7,7 @@
     - [Exemplos](https://github.com/Insper/SAME70-examples)
 
 - APS
-      - [APS 1](IOs-APS)
+    - [APS 1](IOs-APS)
 
 - Labs
     - [Introdução](Introducao)
