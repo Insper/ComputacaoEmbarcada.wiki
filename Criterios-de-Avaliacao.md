@@ -22,6 +22,8 @@ Ao final da primeira semana de aula será aplicada uma prova que deve mapear a d
 
 De forma individual e com base em evidências vocês devem preencher uma tabela que detalha cada objetivo de aprendizagem em rubricas. Essa avaliação complementa a avaliação prática (no quesito individualidade) e tem como principal objetivo deixar explicito para vocês quais passos seguir na disciplina e o que e necessário melhorar.
 
+Se o aluno atingir os critérios para passar no curso, as notas dos objetivos de aprendizagem serão a da própria autoavaliação.
+
 ## APS
 
 As APS serão realizadas em duplas e servirão para que vocês apliquem o que foi visto em laboratório porém de uma forma mais específica que os projetos. Servirá de estudo para a avaliação pratica.
@@ -51,40 +53,16 @@ Para um aluno ser aprovado no curso, é necessário que:
 
 - Avaliação Prática:
     1. Ter média 5 na parte referente ao Quiz.
-    1. Ter no mínimo dois C na parte referente a Implementação.
+    1. Ter no mínimo dois C na parte referente a Implementação, ou:
+        - Ter B na ultima avaliação prática (pode tirar duas notas inferiores a C mas a última precisa ser >= B).
 
 - Projetos:
     1. Todos os projetos com nota igual ou superior a C.
 
-## Mapeando para objetivos
+## Objetivos
 
-Considerando que o os critérios foram atingidos a nota para cada objetivo é calculada por:
-
-1.	Criar softwares para microcontroladores utilizando suas especificidades (periféricos/ lowpower);
-
-    - Média entre: obj1. da AU; Implementação da Avaliar Prática; e parte SW+HW dos projetos.
-    - `mean([AU-obj1, AP-I, PR-I])`
-
-2.	Avaliar e melhorar soluções embarcadas integrando hardware/software levando em conta adequação a uma aplicação;
-
-    - Média entre: obj2. da AU; mean(APS); parte Quiz da AP e Documentação Projetos.
-    - `mean([AU-obj2, mean(APS), AP-Q, PR-D])`
-
-3.	Integrar em um protótipo hardware, software básico, sistema operacional de tempo real e módulos de interfaceamento com usuários, de comunicação e de alimentação.
-
-    - Média entre: obj3. da AU e PR
-    - `mean([AU-obj3, PR])`
-
-4.	Compreender as limitações de microcontroladores e seus periféricos;
-    
-    - Média entre: obj4. da AU; média APS; parte Quiz da AP e Documentação Projetos.
-    - `mean([AU-obj2, mean(APS), AP-Q, PR-D])`
-    
-5.	Buscar e analisar documentação (datasheet) e extrair informações relevantes.
-
-    - Média entre: obj5. da AU; parte Quiz da AP e Documentação Projetos.
-    - `mean([AU-obj2, AP-Q, PR-D])`
+Considerando que o os critérios foram atingidos a nota para cada objetivo será equivalente a nota da autoavaliação para cada objetivo.
    
 ### Nota final
 
-A nota final se dará pela média entre as notas dos objetivos.
+A nota final se dará pela média simples entre os objetivos de aprendizagem.
