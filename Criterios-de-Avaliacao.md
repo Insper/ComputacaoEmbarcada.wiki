@@ -42,26 +42,29 @@ A avaliação dos projetos será composta de: Implementação `PR-I` e Documenta
 
 Para um aluno ser aprovado no curso, é necessário que:
 
-- Mutirão C:
-    1. Ter média igual ou superior a 5 na prova do Mutirão C.
-
 - Autoavaliação:
     1. Atingir no mínimo C em todos os objetivos de aprendizagem com consenso do professor.
 
 - APS
     1. Todas as APS menos uma com conceito igual ou superior a C.
 
-- Avaliação Prática:
-    1. Ter média 5 na parte referente ao Quiz.
-    1. Ter no mínimo dois C na parte referente a Implementação, ou:
-        - Ter B na ultima avaliação prática (pode tirar duas notas inferiores a C mas a última precisa ser >= B).
+- Avaliação Prática `Quiz`:
+    1. Ter média 5 na parte referente ao `Quiz`.
+
+- Avaliação Prática `Implementação`:
+    1. Ter no mínimo dois C na parte referente a `Implementação`, ou
+    1. Ter B na ultima avaliação prática referente a `Implementação`.
 
 - Projetos:
     1. Todos os projetos com nota igual ou superior a C.
 
 ## Objetivos
 
-Considerando que o os critérios foram atingidos a nota para cada objetivo será equivalente a nota da autoavaliação para cada objetivo.
+1. Criar softwares para microcontroladores utilizando suas especificidades (periféricos/ lowpower);
+    - Ponderação entre a maior nota de `Implementação` (descartando a primeira) e nota `Prova Mutirão`:
+    - `Nota = 0.8 * `Implementação` 0.2 * `Mutirão`
+
+Considerando que o os critérios foram atingidos a nota para cada objetivo será equivalente a nota da autoavaliação para cada objetivo com exceção do objetivo
    
 ### Nota final
 
