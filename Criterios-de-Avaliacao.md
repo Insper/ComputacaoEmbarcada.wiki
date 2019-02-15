@@ -54,33 +54,17 @@ Para um aluno ser aprovado no curso, é necessário que:
 - Avaliação Prática `Implementação`:
     1. Ter no mínimo dois C na parte referente a `Implementação`, ou
     1. Ter B na ultima avaliação prática referente a `Implementação`.
-
+      
 - Projetos:
     1. Todos os projetos com nota igual ou superior a C.
 
 ## Objetivos
 
-Considerando que o os critérios foram atingidos a nota para cada objetivo será
+Considerando que o os critérios foram atingidos, a nota do objetivo de aprendizagem *1: Criar softwares para microcontroladores utilizando suas especificidades (periféricos/ lowpower)` será a ponderação entre a nota da `Implementação` e nota `Prova Mutirão`.
 
-```
-1. Criar softwares para microcontroladores utilizando suas especificidades
-(periféricos/ lowpower);
-```
+- **Nota = 0.8 * `Implementação` + 0.2 * `Mutirão`**
 
-- Ponderação entre a maior nota de `Implementação` (descartando a primeira) e nota `Prova Mutirão`:    
-
-**Nota = 0.8 * `Implementação` + 0.2 * `Mutirão`**
-
-```
-2. Avaliar e melhorar soluções embarcadas integrando hardware/software 
-levando em conta adequação a uma aplicação;
-3. Integrar em um protótipo hardware, software básico, sistema operacional 
-de tempo real e módulos de interfaceamento com usuários, de comunicação e de alimentação.
-4. Compreender as limitações de microcontroladores e seus periféricos;
-5. Buscar e analisar documentação (datasheet) e extrair informações relevantes.
-```
-
-**Equivalente a nota da autoavaliação**
+Para os demais objetivos a nota final será equivalente a nota da autoavaliação para o objetivo em questão.
    
 ### Nota final
 
