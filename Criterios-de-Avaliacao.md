@@ -69,7 +69,7 @@ Considerando que o os critérios foram atingidos a nota para cada objetivo será
 
 - Ponderação entre a maior nota de `Implementação` (descartando a primeira) e nota `Prova Mutirão`:    
 
-**Nota = 0.8 * `Implementação` 0.2 * `Mutirão`**
+**Nota = 0.8 * `Implementação` + 0.2 * `Mutirão`**
 
 ```
 2. Avaliar e melhorar soluções embarcadas integrando hardware/software 
