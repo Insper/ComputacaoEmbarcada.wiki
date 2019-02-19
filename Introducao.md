@@ -34,3 +34,7 @@ A boa utilização dos periféricos torna o código mais robusto e permite a oti
 Utilizaremos ao longo do curso um kit de desenvolvimento (hardware) desenvolvida pela Atmel chamada de [SAM-E70 XPLD](https://www.microchip.com/developmenttools/ProductDetails/atsame70-xpld), esse kit possui em seu núcleo o processador ARM Cortex-M7, e algumas outras funcionalidades tais como: memória externa, SD-Card, Ethernet, USB.
 
 Essas funcionalidades extras são também chamadas de periféricos, mas agora não sendo referido aos periféricos do uC mas sim aos periféricos da placa.
+
+## Digital IO
+
+-> [Seguir para](IOs)
