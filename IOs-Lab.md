@@ -32,7 +32,7 @@ Parte 2:
   
 ## Inicializando/ ASF
 
-Copie o projeto [`SAME70-examples/SAME70-Clear`](https://github.com/Insper/SAME70-examples/tree/master/SAME70-Clear) para seu repositório na pasta correta e abra o projeto no AtmelStudio verificando o conteúdo do arquivo `main.c` o mesmo deve estar praticamente vazio salvo comentários, inclusão do arquivo `asf.h` e duas função `init` e `main`:
+Copie o projeto [`SAME70-examples/SAME70-Clear`](https://github.com/Insper/SAME70-examples/tree/master/SAME70-Clear) para seu repositório na pasta correta e abra o projeto no `AtmelStudio` verificando o conteúdo do arquivo `main.c` o mesmo deve estar praticamente vazio salvo comentários, inclusão do arquivo `asf.h` e duas função `init` e `main`:
 
 ``` c
 #include "asf.h"
@@ -123,7 +123,7 @@ Para adicionar ou remover bibliotecas da solução utilize a barra inferior:
 
 ## Inicialização do uC
 
-Antes da execução de qualquer `firmware` é necessário realizarmos configurações no uC que podem ir de configuração de pino/ inicialização de memória/ configuração de clock/ periféricos de comunicação/ ... . No nosso caso, iremos configurar agora o clock e desativar o Watchdo Timer.
+Antes da execução de qualquer `firmware` é necessário realizarmos configurações no uC que podem ir de configuração: pino/ inicialização de memória/ configuração de clock/ periféricos de comunicação/ .... No nosso caso iremos começar configurando o clock do uC e desativando o `WatchDog Timer`.
 
 
 ```diff
@@ -136,12 +136,12 @@ void init(void){
   // Initialize the board clock
   sysclk_init();
   
-  // Disativa WatchDog Timer
+  // Desativa WatchDog Timer
   WDT->WDT_MR = WDT_MR_WDDIS;
 }
 ```
 
-A função `sysclk_init()` é responsável por aplicar as configurações do arquivo [`config/conf_clock.h`](https://github.com/Insper/SAME70-examples/blob/master/SAME70-Clear/src/config/conf_clock.h) no clock do microcontrolador (esse é o mesmo arquivo que foi modificado na primeira aula), que inicializa o Clock do sistema em `300 MHz`.
+A função `sysclk_init()` é responsável por aplicar as configurações do arquivo [`config/conf_clock.h`](https://github.com/Insper/SAME70-examples/blob/master/SAME70-Clear/src/config/conf_clock.h) no gerenciador de clock do microcontrolador (esse é o mesmo arquivo que foi modificado na primeira aula), que inicializa o Clock do sistema em `300 MHz`.
 
 Já a linha [`WDT->WDT_MR = WDT_MR_MDDIS`](https://pt.scribd.com/document/398420674/SAME70#page=188) faz com que o watchdog do microcontrolador seja desligado.
 
@@ -167,7 +167,7 @@ Antes de configurarmos um pino como entrada (botão) ou saída (LED) é necessá
 
 Todos os pinos digitais desse microcontrolador (em outros uC pode ser diferente) são conectados ao um periférico chamado de `Parallel Input/Output Controller (PIO)`, esse periférico é responsável por configurar diversas propriedades desses pino, inclusive se será entrada ou saída (configurado individualmente). Cada PIO pode controlar até 32 pinos (depois veremos o porque disso), e cada PINO está conectado a um único PIO. 
 
-Cada PIO possui um nome referenciado por uma letra: PIO**A** ; PIO**B**; PIO**C**;... . E cada pino possui um número único dentre desse PIO, por exemplo `PIOA11` referencia o "pino 11" do "PIOA". Outra notação utilizada no manual é `PA11`, que representa a mesma coisa.
+Cada PIO possui um nome referenciado por uma letra: PIO**A** ; PIO**B**; PIO**C**;.... E cada pino possui um número único dentro desse PIO, por exemplo `PIOA11` referencia o "pino 11" do "PIOA". Outra notação utilizada no manual é `PA11`, que representa a mesma coisa.
 
 Vá até a secção [`4.4.3 LED` do SAME70-XPLD](https://pt.scribd.com/document/398492442/SAME70-XPLD#page=31) leia sobre o LED encontrado no **kit de desenvolvimento** e responda:
 
@@ -198,7 +198,7 @@ Conforme sintetizado na tabela a seguir:
 #include "asf.h"
 
 + #define LED_PIO           PIOC                  // periferico que controla o LED
-+ #define LED_PIO_ID        12                    // ID desse periférico (PIOC)
++ #define LED_PIO_ID        12                    // ID do periférico PIOC (controla LED)
 + #define LED_PIO_IDX       8u                    // ID do LED no PIO
 + #define LED_PIO_IDX_MASK  (1u << LED_PIO_IDX)   // Mascara para CONTROLARMOS o LED
 ```
@@ -212,7 +212,7 @@ Conforme sintetizado na tabela a seguir:
 
 ### PMC
 
-Antes de podemos configurar um PIO para controlar um pino é necessário ativarmos esse periférico. A maioria dos periféricos do SAME70 inicializam desligados, isso é feito para: diminuir o gasto energético; impedir um periférico que não foi configurado execute.
+Antes de podemos configurar um PIO para controlar um pino é necessário ativarmos esse periférico. A maioria dos periféricos do SAME70 inicializam desligados, isso é feito para: diminuir o gasto energético; impedir um periférico que não foi configurado que execute.
 
 O Power Managament Controller (PMC) é o periférico responsável por "ligar/desligar" os demais periféricos, isso é feito via a liberação ou não do clock para os periféricos. O PMC possui também diversas outras funcionalidades, como descrito no manual do microcontrolador ([`SAME70 Datasheet`](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Manuais/SAME70.pdf)):
 
@@ -225,7 +225,7 @@ Cada periférico do uC possui um ID de identificação ([sec 13 `SAME70 Datashee
 :exclamation: Note pela tabela que o **PIOC** (aquele que irá controlar o LED) possui ID 12, como já inserido nos #defines do nosso `main.c`:
 
 ```c
-#define LED_PIO_ID  12  // ID desse periférico (PIOC)
+#define LED_PIO_ID  12  // ID do periférico PIOC (controla LED)
 ```
 
 O PMC possui diversas funções, estamos agora interessado naquela que ativa um periférico para podermos usar. Essa função é a [`pmc_enable_periph_clk(uint32_t ul_id)`](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pmc__group.html#gad09de55bb493f4ebdd92305f24f27d62) que recebe como parâmetro o ID do periférico que queremos ativar. 
@@ -248,8 +248,9 @@ pmc_enable_periph_clk(LED_PIO_ID);
 Todo pino no PIO é inicializado em modo entrada, para usarmos como saída será necessário indicarmos ao PIO. Para isso, usaremos a seguinte função [`pio_set_output(...)`]((http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html)), definida no [`ASF do SAME70`](http://asf.atmel.com/docs/latest/same70/html/).
 
 ```diff
-+ Inseria a seguinte chamada de função na função de 
-+ inicialização que configura o PIOC bit 8 como saída:
++ Inseria a seguinte chamada de função na
++ inicialização. Isso configura o PIOC para tratar
++ o bit 8 (index 8) como saída.
 ```
 
 ```c
@@ -258,6 +259,8 @@ pio_set_output(LED_PIO, LED_PIO_IDX_MASK, 0, 0, 0);
 ```
 
 - Essa função configura o **index 8** (LED_PIO_IDX) do **PIOC** como sendo saída inicializada em '0', sem [multidrive](https://embeddedartistry.com/blog/2018/6/4/demystifying-microcontroller-gpio-settings) e sem [resistor de pull-up](https://en.wikipedia.org/wiki/Pull-up_resistor).
+
+Note que temos que usar o `LED_PIO_IDX_MASK` nesse caso, em em praticamente todos os outros. Veremos o porque disso no próximo laboratório.
 
 A função [`pio_set_output()`](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html#gaf3727cdc71e8b6c88a4069a90b72a78d) possui os seguintes parâmetros:
 
@@ -315,7 +318,8 @@ pio_clear(PIOC, LED_PIO_IDX);
 
 
 ```diff
-+ Modifique a função `main` para fazermos o LED piscar (1 -> delay 200 ms -> 0 -> delay 200 ms -> ....):
++ Modifique a função `main` para fazermos o LED piscar 
++ interruptamente (1 -> delay 200 ms -> 0 -> delay 200 ms -> ....):
 ```
 
 ```c
@@ -451,7 +455,7 @@ Para esse pino funcionar é necessário que ativemos o `pull-up` nele. `Pull-up`
 
 Para ativarmos o `pull-up` basta chamar a função: [`pio_pull_up()`](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html#gaa9aa20867544ff93c6527b799b3dfcec), detalhada na documentação do ASF.
 
-> Explicação Professor!
+> Explicação do pProfessor!
 
 ### Lendo o botão
 
