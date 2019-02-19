@@ -19,14 +19,18 @@ Com um mercado de 16.5 bilhões de dólares em 2013 [^1] existe uma enorme diver
 
 Os microcontroladores ofertados pelo mercado diferenciam-se principalmente pela sua arquitetura (CORE), quantidade de memória interna (RAM, ROM), e pelos periféricos que o compõem.
 
+Utilizaremos nesse curso um uC da Microchip (comprou a Altera) chamado de [SAME70](https://www.microchip.com/design-centers/32-bit/sam-32-bit-mcus/sam-e-mcus). 
+
 ## Periféricos
 
 Periféricos são pequenos dispositivos eletrônicos que junto com a unidade de processamento (CORE) e memórias compõem um microcontrolador. Os periféricos são responsáveis por executar tarefas simples simultaneamente ao processamento principal do CORE, muitas vezes, adicionam funcionalidades extras ao sistema, tais como: conversor analógico digital (A/D), protocolo de comunicação I2C, USB, ... .
 
-A boa utilização dos periféricos torna o código mais robusto e permite a otimização da utilização do processamento do microcontrolador, um mau uso desses periféricos pode tornar o projeto inviável, mesmo com o melhor processador do mercado. Fig. [fig:cortexE70] ilustra a arquitetura interna do microcontrolador SAM-E70, e seus periféricos.
+A boa utilização dos periféricos torna o código mais robusto e permite a otimização da utilização do processamento do microcontrolador, um mau uso desses periféricos pode tornar o projeto inviável, mesmo com o melhor processador do mercado. A figura a seguir ilustra a arquitetura interna do microcontrolador SAM-E70, e seus periféricos.
 
 ![](imgs/IOs/cortexE70.png)
 
 ## SAM-E70-XPLD hardware
 
-Utilizaremos ao longo do curso um kit de desenvolvimento (hardware) desenvolvida pela Atmel chamada de SAM-E70 XPLD, esse kit possui em seu núcleo o processador ARM Cortex-M7, e algumas outras funcionalidades tais como: memória externa, SD-Card, Ethernet, USB. Essas funcionalidades extras são também chamadas de periféricos, mas agora não sendo referido aos periféricos do uC mas sim aos periféricos da placa.
+Utilizaremos ao longo do curso um kit de desenvolvimento (hardware) desenvolvida pela Atmel chamada de [SAM-E70 XPLD](https://www.microchip.com/developmenttools/ProductDetails/atsame70-xpld), esse kit possui em seu núcleo o processador ARM Cortex-M7, e algumas outras funcionalidades tais como: memória externa, SD-Card, Ethernet, USB.
+
+Essas funcionalidades extras são também chamadas de periféricos, mas agora não sendo referido aos periféricos do uC mas sim aos periféricos da placa.
