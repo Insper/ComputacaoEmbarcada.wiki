@@ -50,15 +50,14 @@ ser associado a uma função diferente (periférico), por exemplo: o I/O
 pode ser controlador pela UART.
 
 Isso fornece flexibilidade ao desenvolvimento de uma aplicação, já que
-os I/Os não possuem uma funcionalidade fixa. Porém não possuímos tanta
-flexibilidade assim, existe uma relação de quais I/Os os periféricos
+os I/Os não possuem uma funcionalidade fixa. Existe uma tabela que informa quais I/Os cada periféricos
 podem controlar.
 
 ![](imgs/IOs/PIOA_mux.png)
 
 Podemos interpretar a tabela como: o pino `102` do microcontrolador
 identificado como `PA0` (PIOA_0) pode ser utilizado como `WKUP0`
-(wakeup) ou mapeado para um dos tres perifericos :
+(wakeup) ou mapeado para um dos tres perifericos:
 
   - Periférico A: PWM (Pulse width modulation)
   - Periférico B: TIOA0 (Timer 0)
@@ -75,14 +74,14 @@ Os I/Os são classificados por sua vez em grandes grupos: A, B,C …. (exe:
 PA01, PB22, PC12) e cada grupo é controlado por um PIO (PIOA, PIOB,
 PIOC, …).
 
-Cada PIO possui controle de energia via o PMC independente, sendo necessário
-ativar o clock de cada um para que o módulo passe a funcionar.
+Cada PIO possui controle independente de energia via o PMC, sendo necessário
+ativar o clock de cada PIO para que o periférico passe a funcionar.
 
 ![](imgs/IOs/PMC-PIOs.png)
 
 ## Configurações
 
-O PIO suporta as seguintes configurações :
+O PIO suporta as seguintes configurações:
 
   - Interrupção em nível ou borda em qualquer I/O
   - Filtragem de "glitch"
@@ -116,7 +115,6 @@ onde:
 4.  Embedded peripheral: O acesso aos pinos pelos periféricos do uC é realizado
     via PIO.
     
-Um diagrama lógico mais detalhado é encontrado no datasheet (I/O Line Control Logic), esse diagrama mostra as
-funções dos registradores e seu impacto no PIO.
+Um diagrama lógico mais detalhado pode ser encontrado no datasheet (I/O Line Control Logic), esse diagrama mostra as funções dos registradores e seu impacto no PIO.
 
 ![Datasheet pg. 571 - I/O Line Control Logic](imgs/IOs/PIO_interno2.png) 
