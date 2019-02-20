@@ -307,10 +307,10 @@ Uma vez que as configurações gerais do uC já foram realizadas (clock e WDT) e
 
 ```c
 // coloca 1 no pino do LED.
-pio_set(PIOC, LED_PIO_IDX);
+pio_set(PIOC, LED_PIO_IDX_MASK);
 
 // coloca 0 no pino do LED
-pio_clear(PIOC, LED_PIO_IDX);
+pio_clear(PIOC, LED_PIO_IDX_MASK);
 ```
 
 - [pio_set](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html#gaff11c04817b1f7279971d1bada01184a)
@@ -333,9 +333,9 @@ int main(void)
   // aplicacoes embarcadas não devem sair do while(1).
   while (1)
   {
-    pio_set(PIOC, LED_PIO_IDX);      // Coloca 1 no pino LED
+    pio_set(PIOC, LED_PIO_IDX_MASK);      // Coloca 1 no pino LED
     delay_ms(200);                   // Delay por software de 200 ms
-    pio_clear(PIOC, LED_PIO_IDX);    // Coloca 0 no pino do LED
+    pio_clear(PIOC, LED_PIO_IDX_MASK);    // Coloca 0 no pino do LED
     delay_ms(200);                   // Delay por software de 200 ms
   }
   return 0;
