@@ -14,8 +14,7 @@ controlador de saída e entrada paralela (PIO), dentre muitos outros.
 
 Os periféricos são configuráveis via escrita/leitura nos registradores
 do microcontrolador, cada periférico possui um endereço único mapeado em
-memória. A Fig. a seguir `Mapa de memória SAME70` define os
-endereços de memórias reservado para cada funcionalidade do uC.
+memória.
 
 Dois periféricos serão utilizados para que possamos controlar os pinos do uC de forma digital (liga/ desliga), são eles o Power Manager Contoller (PMC) e o Parallel Input Output (PIO). O PMC é o periférico responsável por "gerenciar" a energia dos demais periféricos do uC SAME70 e o PIO é o periférico responsável por controlar um pino digital desse uC. Como ilustrado no diagrama a seguir:
 
