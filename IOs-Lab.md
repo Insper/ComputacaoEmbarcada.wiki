@@ -463,7 +463,7 @@ Para lermos um valor de um pino, que foi configurado como entrada devemos utiliz
 
 - Dica: procure pela função `pio_get()` na documentação do [ASF PIO](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html)
 
-- Dica: utilize `PIO_INPUT` no ul_attribute
+- Dica: utilize `PIO_INPUT` no parâmetro `ul_attribute` da função.
 
 
 ### Implementando a lógica
