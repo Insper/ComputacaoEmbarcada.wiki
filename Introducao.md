@@ -1,6 +1,6 @@
 Quando trabalhamos com computação embarcada, devemos ter um conhecimento mais profundo do alvo do programa (hardware) já que não existe uma camada de abstração de hardware (HAL) tal como em um sistema operacional  de alto nível (Linux, Windows, Android, ...).
 
-O correto entendimento do sistema é crucial para o bom funcionamento do programa, pois a aplicação interfaceia diretamente com o mundo externo, manipulando entradas e saídas do sistema (Input e Output = I/O). Esses I/Os podem estar conectados a atuadores, sensores, memórias, interface com o usuário, protocolos de comunicação e muito outros dispositivos que em conjunto formam um sistema embarcado.
+O correto entendimento do sistema é crucial para o bom funcionamento do programa, pois a aplicação interage diretamente com o mundo externo, manipulando entradas e saídas do sistema (Input e Output = I/O). Esses I/Os podem estar conectados a atuadores, sensores, memórias, interface com o usuário, protocolos de comunicação e muito outros dispositivos que em conjunto formam um sistema embarcado.
 
 Podemos classificar esse entendimento em 3 níveis:
 
@@ -15,7 +15,7 @@ O microcontrolador é o dispositivo central do hardware, sendo o responsável pe
 
 ## SAME70 (microcontrolador Arm)
 
-Com um mercado de 16.5 bilhões de dólares em 2013 [^1] existe uma enorme diversidade de microcontroladores, cada um com uma especificidade. Conhecer o alvo do seu código é um fator primordial para o funcionamento correto do sistema.
+Com um mercado de 16.5 bilhões de dólares em 2013, existe uma enorme diversidade de microcontroladores, cada um com uma especificidade. Conhecer o alvo do seu código é um fator primordial para o funcionamento correto do sistema.
 
 Os microcontroladores ofertados pelo mercado diferenciam-se principalmente pela sua arquitetura (CORE), quantidade de memória interna (RAM, ROM), e pelos periféricos que o compõem.
 
@@ -25,7 +25,7 @@ Utilizaremos nesse curso um uC da Microchip (comprou a Altera) chamado de [SAME7
 
 Periféricos são pequenos dispositivos eletrônicos que junto com a unidade de processamento (CORE) e memórias compõem um microcontrolador. Os periféricos são responsáveis por executar tarefas simples simultaneamente ao processamento principal do CORE, muitas vezes, adicionam funcionalidades extras ao sistema, tais como: conversor analógico digital (A/D), protocolo de comunicação I2C, USB, ... .
 
-A boa utilização dos periféricos torna o código mais robusto e permite a otimização da utilização do processamento do microcontrolador, um mau uso desses periféricos pode tornar o projeto inviável, mesmo com o melhor processador do mercado. A figura a seguir ilustra a arquitetura interna do microcontrolador SAM-E70, e seus periféricos.
+A boa utilização dos periféricos torna o código mais robusto e permite a otimização da utilização do processamento do microcontrolador, um mal uso desses periféricos pode tornar o projeto inviável, mesmo com o melhor processador do mercado. A figura a seguir ilustra a arquitetura interna do microcontrolador SAM-E70, e seus periféricos.
 
 ![](imgs/IOs/cortexE70.png)
 
