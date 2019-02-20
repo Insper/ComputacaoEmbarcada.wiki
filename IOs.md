@@ -5,7 +5,7 @@ Leitura recomendada:
 
 # Periféricos
 
-> Utilize o manual encontrado em: [Manuais/SAME70](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Manuais/SAME70.pdf) para resolução dessa secção.
+> Utilize o manual encontrado em: [Manuais/SAME70](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Manuais/SAME70.pdf) para resolução dessa seção.
 
 Periféricos são hardwares auxiliares encontrados no uC que fornecem 
 funcionalidades extras tais como: gerenciador de energia (SUPC),
@@ -23,7 +23,7 @@ Dois periféricos serão utilizados para que possamos controlar os pinos do uC d
 
 # Power Manager Contoller  - PMC 
 
-> Secção 31 do [datasheet SAME70](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Manuais/SAME70.pdf)
+> Seção 31 do [datasheet SAME70](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Manuais/SAME70.pdf)
 
 O Power Management Controller (PMC) é um periférico responsável por
 gerenciar a energia e clock dos demais periféricos. Para utilizarmos um
@@ -61,9 +61,9 @@ Podemos interpretar a tabela como: o pino `102` do microcontrolador
 identificado como `PA0` (PIOA_0) pode ser utilizado como `WKUP0`
 (wakeup) ou mapeado para um dos tres perifericos :
 
-  - Periferico A: PWM (Pulse width modulation)
-  - Periferico B: TIOA0 (Timer 0)
-  - Periferico C: I2C_MCL (I2C master clear)
+  - Periférico A: PWM (Pulse width modulation)
+  - Periférico B: TIOA0 (Timer 0)
+  - Periférico C: I2C_MCL (I2C master clear)
 
 A tabela na página 16 do datasheet (Table 5-1) ilustra quais periféricos
 podem ser associados aos respectivos pinos, a Fig. Mux PIOA mostra as opções para o PIOA0 até
@@ -96,7 +96,7 @@ Iremos ver para que serve algumas dessas configurações ao longo do curso.
 
 ## Funcionalidade
 
-O diagrama de blocos do PIO é ilustrado na Block Diagram
+O diagrama de blocos do PIO é ilustrado no diagrama de blocos (Block Diagram)
 
 ![ Block Diagram - pg. 346](imgs/IOs/PIO_geral.png)
 
@@ -107,7 +107,7 @@ onde:
 
     - DMA é uma forma automática de transferência de dados.
 
-2.  Interrup Controller: Já que o PIO suporta interrupções nos I/Os o
+2.  Interrupt Controller: Já que o PIO suporta interrupções nos I/Os o
     mesmo deve se comunicar com o controlador de interrupções para
     informar a CPU (NVIC) que uma interrupção é requisitada.
 
