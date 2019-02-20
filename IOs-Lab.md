@@ -103,7 +103,7 @@ Será necessário adicionar as seguintes bibliotecas (APIs/ drivers) a esse proj
 - **GPIO - General purpose Input/OutPut (service)**
   - funções para configuração do PIO
 - **IOPORT - General purpose I/O service (service)**
-  - funções para controle dos pinis
+  - funções para controle dos pinos
 - **MPU - Memory Protect Unit (driver)**
   - funções para gerenciamento de memória
 - **PMC - Power Management Controller (driver)**
