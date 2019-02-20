@@ -455,14 +455,16 @@ Para esse pino funcionar é necessário que ativemos o `pull-up` nele. `Pull-up`
 
 Para ativarmos o `pull-up` basta chamar a função: [`pio_pull_up()`](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html#gaa9aa20867544ff93c6527b799b3dfcec), detalhada na documentação do ASF.
 
-> Explicação do pProfessor!
+> Explicação do Professor!
 
 ### Lendo o botão
 
 Para lermos um valor de um pino, que foi configurado como entrada devemos utilizar alguma das funções fornecidas no ASF de interface com o PIO, procure por ela na documentação:
 
-- Dica: procure pela função `pio_get()` na documentação do [ASF PIO](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html
-)
+- Dica: procure pela função `pio_get()` na documentação do [ASF PIO](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html)
+
+- Dica: utilize `PIO_INPUT` no ul_attribute
+
 
 ### Implementando a lógica
 
