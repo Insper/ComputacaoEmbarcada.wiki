@@ -30,7 +30,7 @@ A seguir algumas ideias de venda:
 - Poesias 
 - ....
 
-Rubricas e detalhes de projeto no folder Vending Machine
+Rubricas e detalhes de projeto no [folder Vending Machine](Projeto1-Vending-Machine)
 
 ## Controle remoto
 
@@ -51,4 +51,4 @@ A seguir algumas ideias de controle:
 - ROS (robô robótica/ drone)
 - ...
 
-Rubricas e detalhes de projeto no folder Controle
+Rubricas e detalhes de projeto no [folder Controle](Projeto1-Controle)
