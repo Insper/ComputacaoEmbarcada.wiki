@@ -467,7 +467,12 @@ Para lermos um valor de um pino, que foi configurado como entrada devemos utiliz
 
 - Dica: utilize `PIO_INPUT` no parâmetro `ul_type` da função.
 
-
 ### Implementando a lógica
 
 Agora que somos capazes de ler o estado de um pino, podemos implementar a lógica descrita anteriormente, onde o LED deve piscar 5 vezes somente quando o botão da placa for pressionado. 
+
+## Terminou?
+
+Muito bom! Agora que tal pegar a placa OLED1 (que você recebeu no kit) e usar os LEDs e Botoẽs dela? 
+
+Já da para começar a [APS 1, que é para 15/3](IOs-APS)!
