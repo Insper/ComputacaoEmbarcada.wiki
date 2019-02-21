@@ -1,5 +1,3 @@
-# Projeto 1 - Computação Embarcada 
-
 O primeiro projeto de computação Embarcada é de escopo fechado e tem como principal objetivo fazer com que vocês passem por todo o ciclo de desenvolvimento de um protótipo de um dispositivo embarcado: especificação; implementação; problemas; teste; problemas; finalização e mais **problemas**.
 
 Os dois temas de projetos que podem ser escolhidos são: `máquina de venda automatica` ou `controle remoto`. Os dois projetos podem parecer bem diferentes mas possuem basicamente as mesmas interfaces e funcionalidades. 
