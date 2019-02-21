@@ -1,4 +1,4 @@
-**Entregar primeira semana pós AI**
+> **Entregar primeira semana pós AI**
 
 O primeiro projeto de computação Embarcada é de escopo fechado e tem como principal objetivo fazer com que vocês passem por todo o ciclo de desenvolvimento de um protótipo de um dispositivo embarcado: especificação; implementação; problemas; teste; problemas; finalização e mais **problemas**.
 
