@@ -31,7 +31,6 @@ A entrega final deverá ser um sistema embarcado que via a adição de um [`buzz
 
 ## Materiais
 
-- Kit de desenvolvimento
 - 1x buzzer (piezo)
 - 2x botões (push buttons)
 - 1x protoboard
