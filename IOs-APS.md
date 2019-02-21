@@ -36,6 +36,8 @@ A entrega final deverá ser um sistema embarcado que via a adição de um [`buzz
 - 2x botões (push buttons)
 - 1x protoboard
 
+> Pegar com o Marco no Lab. de Arquitetura de Computadores.
+
 ## Entrega
 
 - Tocar ao menos duas músicas diferentes via buzzer
