@@ -7,9 +7,13 @@
 - APS
     - [APS 1](IOs-APS)
 
-- Labs
-    - [Introdução](Introducao)
-    - [Digital IO](IOs)
-      - [Lab](IOs-Lab) 
-      - [Perguntas](IOs-Perguntas) 
-      - [Dicas](IOs-Dicas)
+## Labs
+
+ - [Introdução](Introducao)
+
+##### LAB 1 
+
+    - [Teoria](IOs)
+    - [Lab](IOs-Lab) 
+    - [Perguntas](IOs-Perguntas) 
+    - [Dicas](IOs-Dicas)
