@@ -402,6 +402,8 @@ Utilizando o manual do kit de desenvolvimento ([SAME70-XPLD.pdf](https://github.
 | Botão SW300           |                    |                 |               |
 
 
+- DICA: Ver novamente como [foi feito](https://github.com/Insper/ComputacaoEmbarcada/wiki/IOs-Lab#pmc) com o LED.
+
 ### Exportando informações para o código 
 
 Agora precisamos fazer a ponte entre o mundo externo e o firmware que será executado no microcontrolador, pela tabela anterior insira e complete os defines a seguir no `main.c` (perto dos defines do LED).
