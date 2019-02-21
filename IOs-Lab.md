@@ -465,7 +465,9 @@ Para lermos um valor de um pino, que foi configurado como entrada devemos utiliz
 
 - Dica: procure pela função `pio_get()` na documentação do [ASF PIO](http://asf.atmel.com/docs/latest/same70/html/group__sam__drivers__pio__group.html)
 
-- Dica: utilize `PIO_INPUT` no parâmetro `ul_type` da função.
+- Dica: utilize [`PIO_INPUT`](http://asf.atmel.com/docs/latest/same70/html/pio_8h.html#a3fec53808ef45d162a52443324c82773) no parâmetro `ul_type` da função. A função `pio_get` pode ler tanto uma entrada quanto uma saída (ai teria que usar `PIO__OUTPUT_0` no `ul_type`). 
+
+> no próximo lab vamos entender como essas funções funcionam!
 
 ### Implementando a lógica
 
