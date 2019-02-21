@@ -6,9 +6,9 @@
 
 ## Projetos
 
-- [Projeto 1](Projeto1-Descricao)
-    - [Controle](Projeto1-Controle)
-    - [Vending Machine](rojeto1-Vending-Machine)
+- [Projeto 1](Projeto-1-Descricao)
+    - [Controle](Projeto-1-Controle)
+    - [Vending Machine](Projeto-1-Vending-Machine)
 
 ## APS
 
