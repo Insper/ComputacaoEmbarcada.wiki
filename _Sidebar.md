@@ -4,8 +4,9 @@
   - [SAME70-XPLD](Kit-de-desenvolvimento)
   - [Exemplos](https://github.com/Insper/SAME70-examples)
 
-- APS
-    - [APS 1](IOs-APS)
+## APS
+
+- [APS 1](IOs-APS)
 
 ## Labs
 
@@ -13,7 +14,7 @@
 
 ##### LAB 1 
 
-    - [Teoria](IOs)
-    - [Lab](IOs-Lab) 
-    - [Perguntas](IOs-Perguntas) 
-    - [Dicas](IOs-Dicas)
+  - [Teoria](IOs)
+  - [Lab](IOs-Lab) 
+  - [Perguntas](IOs-Perguntas) 
+  - [Dicas](IOs-Dicas)
