@@ -44,7 +44,7 @@ Na primeira etapa iremos substituir a função que a Atmel/Microchip já nos dis
 
 > Lembre que essa funcão serve para acionarmos um pino digital (se ele for saída)
 
-Agora será necessário entender como o PIO controla os pinos e o que deve ser feito para que ele atue sobre o pino como desejamos. A parte da secção do manual que fala sobre o PIO e suas saídas/entradas  é a `secção 32 do (`manual SAME70`), vamos analisar:
+Agora será necessário entender como o PIO controla os pinos e o que deve ser feito para que ele atue sobre o pino como desejamos. A parte da secção do manual que fala sobre o PIO e suas saídas/entradas  é a secção 32 do (`manual SAME70`), vamos analisar:
 
 **32.5.4 Output Control**
 
