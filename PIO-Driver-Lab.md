@@ -19,7 +19,18 @@ O objetivo desse laboratório é o do entendimento das funções utilizadas para
 
 # Lab
 
-As seguintes funções devem ser implementadas. Note que as funções devem ser [prototipadas](https://en.wikipedia.org/wiki/Function_prototype) no cabeçalho do código `main.c` caso contrário não podem ser usadas.
+Para que nosso firmware atue corretamente sobre o hardware será necessário ampliarmos nossos conhecimentos sobre o mesmo. O PIO é um dos periféricos mais simples do uC e ao mesmo tempo mais importante pois é por ele que temos o controle de praticamente todos os pinos do uC (digitais). O entendimento de como o mesmo funciona irá possibilitar que utilizemos outros periféricos mais para frente.
+
+Não existe um segredo, será necessário abrirmos o manual do uC e ler as informações que o fabricante disponibiliza, lá teremos detalhado o que deve ser feito para ativarmos uma determinada função ou realizar uma configuração no periférico. Cada chip e cada fabricante opta por implementar uma solução, mas as soluções não são tão distintas assim, aos poucos da para ir pegando o linguajar e os truques, mas isso não diminui a necessidade de ler o manual.
+
+Os periféricos são controlados por registradores. Registradores são pequenas unidades de armazenamento de uma palavra (32bits) que se comportam como uma memória quando alinhados (parecido como fizemos em elementos). Eles são pertencentes aos periféricos e conforme programados (escrita) modificam o periférico em questão (ativando/desligando uma feature....). 
+
+Os registradores podem ser utilizados no hardware de diversas maneiras: Cada bit do registrador (de 32 bits) pode fazer uma ação diferente no periférico; os 32 bits podem representar um número; ....
+
+No caso do PIO temos ao todo 89 registradores, e cada um tem um papel nesse periférico. Na documentação do PIO temos um diagrama que mostra alguns desses registradores e seus papeis no HW:
+
+![](imgs/IOs/PIO_interno2.png)
+
 
 ## _pio_set()
 
