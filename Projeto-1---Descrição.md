@@ -12,7 +12,7 @@ A entrega do projeto deve ser um protótipo funcional, ou seja, deve possuir tod
 
 ## Máquina de venda automática
 
-A máquina de venda deve ser um sistema autônomo que permite a um usuário escolher entre **dois** ou mais itens e comprar **uma** ou mais unidades desse item. O "pagamento" será realizada via um `app androide` com pagamento via `bluetooth`. A seleção dos itens deve ser feita na própria máquina via uma interface homem máquina (IHM). 
+A máquina de venda deve ser um sistema autônomo que permite a um usuário escolher entre **dois** ou mais itens e comprar **uma** ou mais unidades desse item. O "pagamento" será realizada via um `app android` com pagamento via `bluetooth`. A seleção dos itens deve ser feita na própria máquina via uma interface homem máquina (IHM). 
 
 Características principais:
 
