@@ -15,6 +15,7 @@ Vamos agora inicializar o repositório do projeto e começar a trabalhar com a i
 - [ ] Entender o demo
 - [ ] Preencher o [formulário](https://goo.gl/forms/xiQ9N38VDkElyrH13)
 - [ ] Criar um projeto no [HackaDay](https://hackaday.io)
+    - Preencher o projeto com a ideia
 
 São dois os demos de comunicação: Vending Machine e Controle. Cada demo possui um exemplo de firmware (SAME70) e aplicação (software windows/ app android). Os exemplos são bem similares salvo a versão do protocolo blt utilizado. A vending machine utiliza o bluetooth 4.0 (módulo HC10) e o controle o bluetooth 3.0 (módulo HC05/HC06).
 
