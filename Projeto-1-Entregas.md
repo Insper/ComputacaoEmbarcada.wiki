@@ -22,7 +22,7 @@ Vamos agora inicializar o repositório do projeto e começar a trabalhar com a i
 - [ ] Preencher o [formulário](https://goo.gl/forms/xiQ9N38VDkElyrH13)
 
 
-São dois os demos de comunicação: Vending Machine e Controle. Cada demo possui um exemplo de firmware (SAME70) e aplicação (software windows/ app android). Os exemplos são bem similares salvo a versão do protocolo blt utilizado. A vending machine utiliza o bluetooth 4.0 (módulo HC10) e o controle o bluetooth 3.0 (módulo HC05/HC06).
+São dois os demos de comunicação: [Vending Machine](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/HM10-Vending-Machine-Example) e [Controle](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/HC05-Controle-Exemplo). Cada demo possui um exemplo de firmware (SAME70) e aplicação (software windows/ app android). Os exemplos são bem similares salvo a versão do protocolo blt utilizado. A vending machine utiliza o bluetooth 4.0 (módulo HC10) e o controle o bluetooth 3.0 (módulo HC05/HC06).
 
 A escolha pelo 3.0 no caso do controle se deu pois a stack do bluetooth 4.0 ainda não está totalmente resolvida no windows e tivemos dificuldade em criar um programa em python que a utilizasse.
 
