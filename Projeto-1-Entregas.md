@@ -26,3 +26,6 @@ São dois os demos de comunicação: Vending Machine e Controle. Cada demo possu
 
 A escolha pelo 3.0 no caso do controle se deu pois a stack do bluetooth 4.0 ainda não está totalmente resolvida no windows e tivemos dificuldade em criar um programa em python que a utilizasse.
 
+#### Para entregar
+
+Cada grupo deve ao longo da semana fazer uma visita no Lab. de Arquitetura de Computadores e junto com o Marco Mello preencher um documento na qual especifica os módulos que serão usados para 'ler' as entradas e acionar as 'saídas'. Esse documento deve ser apresentando na próxima aula estúdio de projeto.
