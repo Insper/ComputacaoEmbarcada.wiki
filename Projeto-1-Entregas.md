@@ -1,10 +1,14 @@
 As seguintes entregas deverão ser apresentadas/ realizadas nas aulas de segunda feira e servem para guiar o grupo no desenvolvimento do projeto.  
 
-## Primeira aula de estúdio - 18/2
+---------
 
-Apresentação do projeto, alunos devem formar grupos (de até três) e escolher entre uma vending machine ou controle remoto. Devem preencher em sala o CANVAS de [Descrição de Projeto](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Projeto%201/Handout%20descricao%20Projeto.pdf)
+## Aula estúdio 1 - 18/2
 
-## Segunda aula de estúdio - 25/3
+Apresentação do projeto, alunos devem formar grupos (de até três) e escolher entre uma vending machine ou controle remoto. Devem preencher em sala o CANVAS de [Descrição de Projeto](https://github.com/Insper/ComputacaoEmbarcada/blob/master/Projeto%201/Handout%20descricao%20Projeto.pdf).
+
+----------
+
+## Aula estúdio 2  - 25/3
 
 Vamos agora inicializar o repositório do projeto e começar a trabalhar com a interface de comunicação. Para isso, cada grupo deve:
 
