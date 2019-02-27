@@ -1,5 +1,5 @@
 
-Nessa aula iremos utilizar como projeto referência o LAB-1. Vocês devem fazer uma cópia desse projeto para a pasta `Labs/PIO-Driver`, iremos modificar esse projeto.
+Nessa aula iremos utilizar como projeto referência o LAB-1. Vocês devem fazer uma cópia desse projeto para a pasta `Labs/PIO-Driver`, iremos modificar esse projeto. 
 
 ## Entrega
 
@@ -18,7 +18,7 @@ O objetivo desse laboratório é o do entendimento das funções utilizadas para
 
 # Lab
 
-Vamos implementar uma série de funções que irão configurar o periférico PIO via a escrita em seu banco de registradores.
+Vamos implementar uma série de funções que irão configurar o periférico PIO via a escrita em seu banco de registradores. Para isso será necessário ler o manual do uC mais especificamente a [secção do PIO](https://pt.scribd.com/document/398420674/SAME70?start_page=344).
 
 ## _pio_set()
 
