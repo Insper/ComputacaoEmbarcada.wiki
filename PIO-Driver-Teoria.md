@@ -14,6 +14,8 @@ Hardware Abstraction Layer (HAL) é uma camada de abstração entre o software e
 
 A ARM tem tentando criar um HAL universal para os seus microcontroladores, mas ainda não possui muita adesão da industria e dos desenvolvedores. Esse movimento se deu para possibilitar que um firmware seja portável entre diferentes fabricantes (o que não é possível de forma direta hoje em dia, cada fabricante disponibiliza o seu próprio HAL). O [*Cortex Microcontroller Software Interface Standard* (cmsis)](https://developer.arm.com/embedded/cmsis) é essa biblioteca que está sendo desenvolvido pela ARM.
 
+![](https://developer.arm.com/-/media/developer/Block%20Diagrams/CMSIS%20Diagram%20v2.png?revision=eeffdf0d-2869-43a2-9b86-adde133af9be?w=600&hash=D3BB96F11DE44159B5E7DB29561A3765.ashx?revision=eeffdf0d-2869-43a2-9b86-adde133af9be&la=en)
+
 Já parou para pensar por que o Arduino é tão popular? Por que ele venceu essa batalha e não outro kit de desenvolvimento (SIM, existem muitossss kits de desenvolvimento, de uma olhada nessa [lista da digikey](https://www.digikey.com/products/en/development-boards-kits-programmers/evaluation-boards-embedded-mcu-dsp/786)? Na minha visão é devido a ele possuir um ótimo HAL, você se importa com qual Arduino está trabalhando? UNO, DUE? ... Não! As funções que utiliza para configurar os pinos com saída/entrada/ PWM/ AD são as mesmas. 
 
 Como as funções são as mesmas se o chip muda? Devido ao HAL que o Arduino fornece que abstrai o acesso ao hardware pela chamada de funções. As funções são simples e intuitivas! Elas escodem tudo que é de complexo do hardware.
