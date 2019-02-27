@@ -27,4 +27,5 @@
   - [Dicas](IOs-Dicas)
 
 ##### LAB 2
+  - [Teoria](PIO-Driver-Teoria)
   - [Lab](PIO-Driver-Lab) 
