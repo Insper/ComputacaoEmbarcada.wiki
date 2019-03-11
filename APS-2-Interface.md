@@ -14,9 +14,9 @@ A galera de marketing disponibilizou alguns cenários de uso da máquina de lava
 
 ### Cenário 1
 
-<img align="left" width="81" height="121" src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?cs=srgb&dl=adult-athlete-business-697509.jpg&fm=jpg"> Joaquim chega em casa e seu filho de 1 ano já pede colo, quando passa pela lavanderia vê uma pilha de roupas em cima da máquina e resolve colocar uma parte para lavar (como o bebê está sem roupa, decide por lavar as roupas dele). Com o bebê no colo, separa as roupas e as coloca dentro da máquina, adiciona sabão e amaciante, seleciona o ciclo "Lavagem Diária" e liga a máquina. Sai da lavanderia para fazer outra coisa da vida.
+<img align="left" width="81" height="121" src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?cs=srgb&dl=adult-athlete-business-697509.jpg&fm=jpg"> Joaquim chega em casa e seu filho de 1 ano já pede colo, quando passa pela lavanderia vê uma pilha de roupas em cima da máquina e resolve colocar uma parte para lavar (como o bebê está sem roupa, decide por lavar as roupas dele). Com o bebê no colo, separa as roupas e as coloca dentro da máquina, adiciona sabão e amaciante, seleciona o ciclo Lavagem Diária e liga a máquina. Sai da lavanderia para fazer outra coisa da vida.
 
-Enquanto a máquina está lavando, sua filhinha Elisa de três anos resolve brincar com a máquina, apertando todos os botões possíveis e imaginários ao mesmo tempo e tentando abrir a porta de qualquer forma (querendo pegar o sabão e as bolinhas de dentro da máquina). 
+Enquanto a máquina está lavando, sua filhinha de três anos resolve brincar com a máquina, apertando todos os botões possíveis e imaginários ao mesmo tempo e tentando abrir a porta de qualquer forma (querendo pegar o sabão e as bolinhas de dentro da máquina). 
 
 Como já está acostumado com isso, foi até a máquina e ativou a trava de segurança (que bloqueia o painel) e está tranquilo com a filha brincando na máquina.
 
@@ -33,7 +33,7 @@ Seleciona o ciclo que o agrade e como não faz ideia do tempo que irá levar a l
 
 ### Cenário 3
 
-<img align="left" width="88" height="63" src="https://images.pexels.com/photos/1537004/pexels-photo-1537004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"> Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. Com a nova máquina instalada pelo técnico, coloca as roupas e os produtos de limpeza dentro da máquina e cicla pelos modos de lavagem até encontrar uma opção que a agrade (passa varias vezes por todos os modos até decidir qual irá usar). Como tem dificuldade de leitura repara nos logos para entender a configuração que mais a agrada. 
+<img align="left" width="88" height="63" src="https://images.pexels.com/photos/1537004/pexels-photo-1537004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"> Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. Com a nova máquina instalada pelo técnico, coloca as roupas e os produtos de limpeza dentro da máquina e cicla pelos modos de lavagem até encontrar uma opção que a agrade (passa varias vezes por todos os modos até decidir qual irá usar). Como tem dificuldade de leitura repara nos icones para entender a configuração que mais a agrada. 
 
 Tenta ligar a máquina, mas a mesma informa que a porta está aberta, com tantas coisas novas esqueceu dessa parte, fecha a porta e inicia a lavagem. Após alguns minutos volta para verificar se a lavagem já acabou, tenta abrir a porta da máquina (ela está ligada! a máquina nova é muito silenciosa) mas não consegue. Repara que o painel informa que a lavagem está em progresso, volta a ler seu livro.
 
