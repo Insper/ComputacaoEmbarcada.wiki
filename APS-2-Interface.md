@@ -32,11 +32,13 @@ Coloca sua roupas na máquina e vai passando pelos ciclos pré configurados de l
 
 ### Cenário 3
 
-Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. No começo estranhou um pouco a nova máquina, mas foi capaz de usar a mesma mesmo sem saber ler direito (consegue ler números, dinheiro é com ela!).
+Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. Com a nova máquina instalada pelo técnico, coloca as roupas e os produtos de limpeza dentro da máquina e cicla pelos modos de lavagem até encontrar uma opção que a agrade (passa varias vezes por todos os modos até decidir qual irá usar). Como tem dificuldade de leitura repara nos logos para entender a configuração que mais a agrada. 
+
+Tenta ligar a máquina, mas a mesma informa que a porta está aberta, com tantas coisas novas esqueceu dessa parte, fecha a porta e inicia a lavagem. Após alguns minutos volta para verificar se a lavagem já acabou, tenta abrir a porta da máquina (ela está ligada! a máquina nova é muito silenciosa) mas não consegue. Repara que o painel informa que a lavagem está em progresso, volta a ler seu livro.
 
 ### (rubrica B) Cenário 4
 
-Eduardo Marossi quando vai lavar roupas gosta de ter o controle total da máquina, escolhe manualmente a quantidade de enxágues, temperatura da água e todas as opções que estão disponíveis de acordo com a roupa que vai lavar, é praticamente um alquimista! 
+Eduardo Marossi vai lavar as suas roupas que utiliza para trabalhar, tem muito carinho por elas. Separa as roupas coloridas das claras e as coloca na máquina. Seleciona o modo de lavagem customizado e configura a máquina para operar com 2 enxágues, temperatura de 45 graus C, centrifugação em 800 RPM (não quer estragar suas roupas) e ativa o `bubble` e não seleciona a lavagem pesada (é praticamente um alquimista!).
 
 ## Engenharia
 
