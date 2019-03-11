@@ -62,18 +62,20 @@ As duas equipes chegaram em um consenso quanto a essa nova interface: deve ser i
 
 A entrega final deverá ser uma interface que possibilite a um usuário usar uma máquina de lavar roupa e que deve satisfazer os cenários do marketing e respeitar as restrições de engenharia. Isso irá padronizar a interface entre diversas máquinas e facilitar o desenvolvimento de novos produtos. 
 
+Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cenários de uso.
+
 ## Rubrica
 
 - A
-    - Ao menos um item:
-      - Interface possui animações 
-      - Possibilita usuário salvar configuração  customizada (cenário #4)
-        - e2prom/ flash
+(um item extra)
+   - Interface possui animações 
+   - Possibilita usuário salvar configuração  customizada (cenário `#4`)
+     - e2prom/ flash
 - B
-    - Satisfaz cenário #4
+    - Satisfaz cenário `#4`, ou:
     - Cria dinamicamente o menu com base no arquivo `.h`
 - C
-    - Satisfaz cenários #1, #2, #3
+    - Satisfaz cenários `#1`, `#2` e `#3`
     - Interface *LCD touch*
     - Lê e aciona interfaces da máquina
 - D
