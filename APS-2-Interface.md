@@ -28,7 +28,7 @@ O Marco Mello (sim o Marcão) desce do seu apartamento para a lavanderia compart
 
 Depois de esperar por mais que queria (30 min), uma das lavagens enfim acabou, mas nada do dono das roupas. Depois de esperar por mais um tempinho e já de saco cheio, resolve tirar as roupas da máquina e colocar ('jogar') em um canto. 
 
-Coloca sua roupas na máquina e vai passando pelos ciclos pré configurados de lavagem até encontrar um que o agrada (quantidade de lavagens, velocidade de centrifugação, temperatura da água, ...). Como não faz ideia do tempo que irá levar a lavagem, sobre para o seu apartamento para tirar um cochilo e acorda bravo no dia seguinte que suas roupas vão estar fedendo. 
+Seleciona o ciclo que o agrade e como não faz ideia do tempo que irá levar a lavagem, sobre para o seu apartamento para tirar um cochilo e acorda bravo no dia seguinte que suas roupas vão estar fedendo. 
 
 ### Cenário 3
 
