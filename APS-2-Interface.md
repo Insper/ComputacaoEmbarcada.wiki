@@ -14,31 +14,32 @@ A galera de marketing disponibilizou alguns cenários de uso da máquina de lava
 
 ### Cenário 1
 
-Seu professor (Rafael Corsi) chega em casa e seu filho de 1 ano já pede colo, quando passa pela lavanderia vê uma pilha de roupas em cima da máquina e resolve colocar uma parte para lavar (como o bebê está sem roupa, decide por lavar as roupas dele). Com o bebê no colo, separa as roupas e as coloca dentro da máquina, adiciona sabão e amaciante, seleciona o ciclo "Lavagem Diária" e liga a máquina. Sai da lavanderia para fazer outra coisa da vida.
+<img align="left" width="81" height="121" src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?cs=srgb&dl=adult-athlete-business-697509.jpg&fm=jpg"> Joaquim chega em casa e seu filho de 1 ano já pede colo, quando passa pela lavanderia vê uma pilha de roupas em cima da máquina e resolve colocar uma parte para lavar (como o bebê está sem roupa, decide por lavar as roupas dele). Com o bebê no colo, separa as roupas e as coloca dentro da máquina, adiciona sabão e amaciante, seleciona o ciclo "Lavagem Diária" e liga a máquina. Sai da lavanderia para fazer outra coisa da vida.
 
 Enquanto a máquina está lavando, sua filhinha Elisa de três anos resolve brincar com a máquina, apertando todos os botões possíveis e imaginários ao mesmo tempo e tentando abrir a porta de qualquer forma (querendo pegar o sabão e as bolinhas de dentro da máquina). 
 
-Como o Rafael já está acostumado com isso, foi até a máquina e ativou a trava de segurança (que bloqueia o painel) e está tranquilo com a filha brincando na máquina.
+Como já está acostumado com isso, foi até a máquina e ativou a trava de segurança (que bloqueia o painel) e está tranquilo com a filha brincando na máquina.
+
 
 ### Cenário 2
 
 (deve propor uma solução)
 
-O Marco Mello (sim o Marcão) desce do seu apartamento para a lavanderia compartilhada do prédio. Chegando lá repara que todas as máquinas já estão em uso e que os donos das roupas subiram para seus apartamentos. Ele decide sentar em uma cadeira e esperar um pouco na esperança que alguma lavagem já esteja por acabar (as máquinas não exibem o tempo até finalizar).
+<img align="left" width="81" height="121" src="https://images.pexels.com/photos/997472/pexels-photo-997472.jpeg?cs=srgb&dl=adult-boy-eyes-997472.jpg&fm=jpg"> Pedro desce do seu apartamento para a lavanderia compartilhada do prédio. Chegando lá repara que todas as máquinas já estão em uso e que os donos das roupas subiram para seus apartamentos. Ele decide sentar em uma cadeira e esperar um pouco na esperança que alguma lavagem já esteja por acabar (as máquinas não exibem o tempo até finalizar).
 
 Depois de esperar por mais que queria (30 min), uma das lavagens enfim acabou, mas nada do dono das roupas. Depois de esperar por mais um tempinho e já de saco cheio, resolve tirar as roupas da máquina e colocar ('jogar') em um canto. 
 
-Seleciona o ciclo que o agrade e como não faz ideia do tempo que irá levar a lavagem, sobre para o seu apartamento para tirar um cochilo e acorda bravo no dia seguinte que suas roupas vão estar fedendo. 
+Seleciona o ciclo que o agrade e como não faz ideia do tempo que irá levar a lavagem, sobre para o seu apartamento para tirar um cochilo (dormindo mais que de deveria) e acorda bravo no dia seguinte que suas roupas vão estar fedendo. 
 
 ### Cenário 3
 
-Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. Com a nova máquina instalada pelo técnico, coloca as roupas e os produtos de limpeza dentro da máquina e cicla pelos modos de lavagem até encontrar uma opção que a agrade (passa varias vezes por todos os modos até decidir qual irá usar). Como tem dificuldade de leitura repara nos logos para entender a configuração que mais a agrada. 
+<img align="left" width="88" height="63" src="https://images.pexels.com/photos/1537004/pexels-photo-1537004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"> Vó Hilda, contra sua vontade, foi forçada a trocar de máquina de lavar roupas após a sua praticamente desmontar de tanto uso. Com a nova máquina instalada pelo técnico, coloca as roupas e os produtos de limpeza dentro da máquina e cicla pelos modos de lavagem até encontrar uma opção que a agrade (passa varias vezes por todos os modos até decidir qual irá usar). Como tem dificuldade de leitura repara nos logos para entender a configuração que mais a agrada. 
 
 Tenta ligar a máquina, mas a mesma informa que a porta está aberta, com tantas coisas novas esqueceu dessa parte, fecha a porta e inicia a lavagem. Após alguns minutos volta para verificar se a lavagem já acabou, tenta abrir a porta da máquina (ela está ligada! a máquina nova é muito silenciosa) mas não consegue. Repara que o painel informa que a lavagem está em progresso, volta a ler seu livro.
 
 ### (rubrica B) Cenário 4
 
-Eduardo Marossi vai lavar as suas roupas que utiliza para trabalhar, tem muito carinho por elas. Separa as roupas coloridas das claras e as coloca na máquina. Seleciona o modo de lavagem customizado e configura a máquina para operar com 2 enxágues, temperatura de 45 graus C, centrifugação em 800 RPM (não quer estragar suas roupas) e ativa o `bubble` e não seleciona a lavagem pesada (é praticamente um alquimista!).
+<img align="left" width="81" height="121" src="https://images.pexels.com/photos/1991468/pexels-photo-1991468.jpeg?cs=srgb&dl=beard-cap-colorful-sunglasses-1991468.jpg&fm=jpg"> Jan vai lavar as suas roupas que utiliza para trabalhar, tem muito carinho por elas. Separa as roupas coloridas das claras e as coloca na máquina. Seleciona o modo de lavagem customizado e configura a máquina para operar com 2 enxágues, temperatura de 45 graus C, centrifugação em 800 RPM (não quer estragar suas roupas) e ativa o `bubble` e não seleciona a lavagem pesada (é praticamente um alquimista!).
 
 ## Engenharia
 
