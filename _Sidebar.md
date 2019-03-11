@@ -13,7 +13,8 @@
    
 ## APS
 
-- [APS 1](IOs-APS)
+- [APS 1](APS-1-Musical)
+- [APS 2](APS-2-Interface)
 
 ## Labs
 
