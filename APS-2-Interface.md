@@ -45,6 +45,25 @@ Tenta ligar a máquina, mas a mesma informa que a porta está aberta, com tantas
 
 Os engenheiros dessa empresa querem porque querem que vocês já desenvolvam o protótipo com a estrutura de código padrão que eles já possuem, e que serve como configuração dos menus de todas as máquinas da empresa. Vocês não vão conseguir fugir disso! E terão que usar essa estrutura de código.
 
+Verificar pasta no repositório [`ComputacaoEmbarcada/APS-2/`](https://github.com/Insper/ComputacaoEmbarcada/tree/master/APS-2) onde dois arquivos foram disponibilizados: `main.c` (exemplo de como usar o `.h`) e o `maquina1.h` (que possui informações dos ciclos). 
+
+No `maquina.h` é criado uma struct para armazenar as informações de cada modo de configuração disponível: 
+
+```c
+
+struct ciclo{
+  char nome[32];           // nome do ciclo, para ser exibido
+  int  enxagueTempo;       // tempo que fica em cada enxague
+  int  enxagueQnt;         // quantidade de enxagues
+  int  centrifugacaoRPM;   // velocidade da centrifugacao
+  int  centrifugacaoTempo; // tempo que centrifuga
+  char heavy;              // modo pesado de lavagem
+  char bubblesOn;          // smart bubbles on (???)
+  t_ciclo *previous;
+  t_ciclo *next;
+};
+```
+
 A máquina que vocês terão que controlar deve possuir as seguintes interfaces:
 
 - Entradas/Saídas (digitais) da máquina:
