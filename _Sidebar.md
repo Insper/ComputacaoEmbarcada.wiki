@@ -13,8 +13,8 @@
    
 ## APS
 
-- [APS 1](APS-1-Musical)
-- [APS 2](APS-2-Interface)
+- [APS 1 - Musical ](APS-1-Musical)
+- [APS 2 - IHM](APS-2-Interface)
 
 ## Labs
 
