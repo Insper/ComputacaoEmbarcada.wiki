@@ -32,6 +32,10 @@ O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-e
 
 - **Leia o [README](https://github.com/Insper/SAME70-examples/blob/master/Perifericos-uC/PIO-IRQ/README.md) desse exemplo!**
 
+```diff
++ Execute o exemplo na placa!
+```
+
 ## Melhorando o exemplo
 
 A seguir boas práticas que devem ser realizadas para melhor trabalharmos com interrupções.
@@ -80,15 +84,11 @@ void main(void){
 
 ```
 
-```
-
-```
-
 
 Modifique o exemplo para trabalhar com flag. Note que será interessante criar um nova função chamada de `pisca_led()`, que será chamada para piscar o LED.
 
 ```diff
-+ implemente e teste!
++ Implemente e teste no HW!
 ```
 
 ### Low power modes
@@ -142,12 +142,12 @@ Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt)
 
 ```diff
 + Modifique o exemplo para entrar em modo sleep
++ Implemente e teste no HW!
 ```
 
 # Código exemplo OLED
 
 Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina **06-PIO-IRQ-LCD**.
-
 
 ```diff
 + Copiei a pasta do exemplo para o seu
@@ -155,6 +155,4 @@ Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxto
 + Com o nome: LCD-PIO-IRQ
 ```
 
-Para detalhes desse exemplo, leia o [`README`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) disponível em sua página.
-
-> Agora comece modificando esse exemplo e inserindo a interrupção do botão da placa nele.
+Agora comece modificando esse exemplo e inserindo a interrupção do botão da placa nele.
