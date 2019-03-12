@@ -1,5 +1,3 @@
-# Entrega
-
 | Pasta             |
 |-------------------|
 | `Labs/PIO-IRQ` |
@@ -13,13 +11,6 @@
     - [ ] Implementar lógica de controle da frequência do LED
     - [ ] Exibir no LCD a frequência do LED
 
-## Entrega Final
-
-Iremos trabalhar em um exemplo que configura o OLED (que deve ser conectado na placa) e devemos incorporar o exemplo da interrupção aqui, ampliando sua funcionalidade. A entrega final deve possuir as funcionalidades a seguir:
-
-Devemos ter dois botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões**.
-
-Deve-se apresentar junto com o firmware um diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto.
 
 # Laboratório
 
@@ -147,12 +138,21 @@ Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt)
 
 # Código exemplo OLED
 
-Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina **06-PIO-IRQ-LCD**.
+| Pasta             |
+|-------------------|
+| `Labs/OLED-PIO` |
 
-```diff
-+ Copiei a pasta do exemplo para o seu
-+ repositório da disciplina.
-+ Com o nome: LCD-PIO-IRQ
-```
+Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina `Labs/OLED-PIO`.
 
-Agora comece modificando esse exemplo e inserindo a interrupção do botão da placa nele.
+Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado na placa) e incorporar o exemplo da interrupção aqui (vamos ampliar sua funcionalidade!). A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões**.
+
+A entrega final deve possuir as funcionalidades a seguir:
+
+- Três botões externos a placa
+  - Botão 1: aumenta frequência do LED
+  - Botão 3: diminui frequência do LED
+  - Botão 2: para pisca LED
+- OLED deve exibir a frequência do LED
+- Diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto.
+
+> Muito simples para você? Faça os LEDs piscarem com o [TimerCounter](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/TC-RTC-IRQ/TC-RTC-IRQ)!
