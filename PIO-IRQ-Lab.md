@@ -23,29 +23,35 @@ Deve-se apresentar junto com o firmware um diagrama de blocos que especifica qua
 
 # Laboratório
 
-O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-examples/tree/master/PIO-IRQ) demonstra como configurar o botão da placa e utilizar a interrupção em um pino do PIO.
+O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/PIO-IRQ) demonstra como configurar o botão da placa e utilizar a interrupção em um pino do PIO.
 
 ```diff
-- Copie esse exemplo para a pasta do seu repositório da disciplina.
++ Copie esse exemplo para a pasta do
++ seu repositório.
 ```
 
-- **Leia o [README](https://github.com/Insper/SAME70-examples/tree/master/PIO-IRQ) desse exemplo !**
+- **Leia o [README](https://github.com/Insper/SAME70-examples/blob/master/Perifericos-uC/PIO-IRQ/README.md) desse exemplo!**
 
 ## Melhorando o exemplo
 
 A seguir boas práticas que devem ser realizadas para melhor trabalharmos com interrupções.
 
-### IRQ -  Keep them short and simple 
+### IRQ - Keep it short and simple 
 
-O tempo que um uC deve ficar na interrupção é o mais rápido possível, não é uma boa boa prática gastar muito tempo dentro de uma interrupção, a interrupção só deve executar códigos críticos o resto deve ser processado no loop principal (`while(1)`) pelos principais motivos a seguir:
+O tempo que um uC deve ficar na interrupção deve ser o mais rápido possível, não é uma boa prática gastar muito tempo dentro de uma interrupção, a interrupção só deve executar códigos críticos o resto deve ser processado no loop principal (`while(1)`) pelos principais motivos a seguir:
 
-1. Outras interrupções de mesma prioridade irão aguardar o retorno da interrupção. O projeto deixará de servir de maneira rápida a uma interrupção.
+1. Outras interrupções de mesma prioridade irão aguardar o retorno da interrupção. O projeto deixará de servir de maneira rápida a uma interrupção se ficar muito tempo nela.
 2. Nem todas as funções são reentrantes. Funções como `printf` podem não operar corretamente dentro de interrupções (mais de uma chamada por vez).
-3. RTOS : As tarefas devem ser executadas em tasks e não nas interrupções, possibilitando assim um maior controle do fluxo de execução do firmware.
+3. RTOS: As tarefas devem ser executadas em tasks e não nas interrupções, possibilitando assim um maior controle do fluxo de execução do firmware (vamos ver isso mais para frente).
 
 #### FLAG
 
 A solução a esse problema é sempre que possível devemos realizar o processamento de uma interrupção no loop principal, essa abordagem é muito utilizada em sistemas embarcados. E deve ser feita da forma a seguir:
+
+- Define-se uma variável global que servirá como `flag` (`true` ou `false`)
+- Interrupção muda status da `flag`
+- `while(1)` verifica status da `flag` para realizar ação.
+- `while(1)` zera `flag` (acknowledge) 
 
 ``` c
 volatile Bool but_flag = false;
@@ -69,23 +75,27 @@ void main(void){
      // reseta flag
      but_flag = false;
    }
-
   }
 }
 
 ```
 
+```
+
+```
+
+
+Modifique o exemplo para trabalhar com flag. Note que será interessante criar um nova função chamada de `pisca_led()`, que será chamada para piscar o LED.
+
 ```diff
-- Modifique o firmware para trabalhar com flag. Note que será interessante
-- criar um nova função chamada de pisca_led(), que será chamada para
-- piscar o LED.
++ implemente e teste!
 ```
 
 ### Low power modes
 
-Trabalhar por interrupção possui duas grandes vantagens : 1. Responder imediato a um evento e 2. Possibilitar o uC entrar em modos de baixo gasto energético (`sleep modes`).
+Trabalhar por interrupção possui duas grandes vantagens: 1. Responder imediato a um evento e 2. Possibilitar o uC entrar em modos de baixo gasto energético (`sleep modes`).
 
-Cada uC possui seus modos de baixo consumo energético, no caso do uC utilizado no curso são 4 modos distintos de operação, cada um com sua vantagem - desvantagem.
+Cada uC possui seus modos de baixo consumo energético, no caso do uC utilizado no curso são 4 modos distintos de operação, cada um com sua vantagem / desvantagem.
 
 - Active Mode
 
@@ -107,39 +117,42 @@ Cada uC possui seus modos de baixo consumo energético, no caso do uC utilizado 
 
 #### ASF
 
-Para termos acesso as funções da atmel que lidam com o sleep mode devemos adicionar a biblioteca no Atmel Studio :
+Para termos acesso as funções da atmel que lidam com o `sleep mode` devemos adicionar a biblioteca no Atmel Studio:
 
 - `ASF -> ASF Wizard ->`
 
 Agora basta adicionar a biblioteca **Sleep manager (service)** ao projeto.
 
-Agora podemos usar as funções de low power, primeiramente iremos utilizar somente o modo : sleep mode via a chamada da função a seguir :
+Agora podemos usar as funções de low power, primeiramente iremos utilizar somente o modo `sleep mode` via a chamada da função a seguir:
 
 ``` c
 void main(void){ 
   while(1){
+     // Entra em sleep mode
+     // Código 'trava' aqui até ser
+     // 'acordado' 
      pmc_sleep(SAM_PM_SMODE_SLEEP_WFI);
       
      ...
- 
   }
 }
 ```
 
-Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt), essa função age como sendo "blocante" ou seja,  execução do código é interrompida nela até que uma interrupção "acorde" o uC.
+Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt), essa função age como "blocante" onde  execução do código é interrompida nela até que uma interrupção "acorde" o uC.
 
 ```diff
-- Faça esse exemplo entrar em modo sleep
++ Modifique o exemplo para entrar em modo sleep
 ```
 
-# Código exemplo LCD
+# Código exemplo OLED
 
 Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina **06-PIO-IRQ-LCD**.
 
 
 ```diff
-- Copiei a pasta do exemplo para o seu repositório da disciplina.
-- Com o nome: LCD-PIO-IRQ
++ Copiei a pasta do exemplo para o seu
++ repositório da disciplina.
++ Com o nome: LCD-PIO-IRQ
 ```
 
 Para detalhes desse exemplo, leia o [`README`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) disponível em sua página.
