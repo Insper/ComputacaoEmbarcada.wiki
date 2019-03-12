@@ -144,7 +144,7 @@ Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt)
 
 Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina `Labs/OLED-PIO`.
 
-Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado na placa) e incorporar o exemplo da interrupção aqui (vamos ampliar sua funcionalidade!). A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões**.
+Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado na placa) e incorporar o exemplo da interrupção aqui (vamos ampliar sua funcionalidade!). A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões** e sempre que possível, entrar em **sleep mode**.
 
 A entrega final deve possuir as funcionalidades a seguir:
 
@@ -153,6 +153,9 @@ A entrega final deve possuir as funcionalidades a seguir:
   - Botão 3: diminui frequência do LED
   - Botão 2: para pisca LED
 - OLED deve exibir a frequência do LED
-- Diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto.
+- Entrar em `sleep mode` sempre que possível
+- Consumo medido da placa nos modos:
+   - Piscando/ Parado
+- Diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto e como cada pino é lido.
 
 > Muito simples para você? Faça os LEDs piscarem com o [TimerCounter](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/TC-RTC-IRQ/TC-RTC-IRQ)!
