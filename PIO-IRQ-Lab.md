@@ -1,0 +1,147 @@
+# Entrega
+
+| Pasta             |
+|-------------------|
+| `Labs/PIO-IRQ` |
+
+- Ao final da aula: 
+    - [ ] Modificar exemplo para trabalhar com flags
+    - [ ] Entrar em sleep mode
+    - [ ] Integrar exemplo `PIO-IRQ` no exemplo do `OLED`
+    - [ ] Configurar 3 novos botões externos a placa em modo leitura
+    - [ ] Configurar 3 novos callbacks nesses botões
+    - [ ] Implementar lógica de controle da frequência do LED
+    - [ ] Exibir no LCD a frequência do LED
+
+## Entrega Final
+
+Iremos trabalhar em um exemplo que configura o OLED (que deve ser conectado na placa) e devemos incorporar o exemplo da interrupção aqui, ampliando sua funcionalidade. A entrega final deve possuir as funcionalidades a seguir:
+
+Devemos ter dois botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões**.
+
+Deve-se apresentar junto com o firmware um diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto.
+
+# Laboratório
+
+O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-examples/tree/master/PIO-IRQ) demonstra como configurar o botão da placa e utilizar a interrupção em um pino do PIO.
+
+```diff
+- Copie esse exemplo para a pasta do seu repositório da disciplina.
+```
+
+- **Leia o [README](https://github.com/Insper/SAME70-examples/tree/master/PIO-IRQ) desse exemplo !**
+
+## Melhorando o exemplo
+
+A seguir boas práticas que devem ser realizadas para melhor trabalharmos com interrupções.
+
+### IRQ -  Keep them short and simple 
+
+O tempo que um uC deve ficar na interrupção é o mais rápido possível, não é uma boa boa prática gastar muito tempo dentro de uma interrupção, a interrupção só deve executar códigos críticos o resto deve ser processado no loop principal (`while(1)`) pelos principais motivos a seguir:
+
+1. Outras interrupções de mesma prioridade irão aguardar o retorno da interrupção. O projeto deixará de servir de maneira rápida a uma interrupção.
+2. Nem todas as funções são reentrantes. Funções como `printf` podem não operar corretamente dentro de interrupções (mais de uma chamada por vez).
+3. RTOS : As tarefas devem ser executadas em tasks e não nas interrupções, possibilitando assim um maior controle do fluxo de execução do firmware.
+
+#### FLAG
+
+A solução a esse problema é sempre que possível devemos realizar o processamento de uma interrupção no loop principal, essa abordagem é muito utilizada em sistemas embarcados. E deve ser feita da forma a seguir:
+
+``` c
+volatile Bool but_flag = false;
+
+void but_callBack(void){
+ but_flag = true;
+}
+
+void main(void){
+  // ...
+  // inicializacao
+  
+  while(1){
+  
+   // trata interrupção do botão
+   if(but_flag){
+     // código
+     // ..
+     // ..
+     
+     // reseta flag
+     but_flag = false;
+   }
+
+  }
+}
+
+```
+
+```diff
+- Modifique o firmware para trabalhar com flag. Note que será interessante
+- criar um nova função chamada de pisca_led(), que será chamada para
+- piscar o LED.
+```
+
+### Low power modes
+
+Trabalhar por interrupção possui duas grandes vantagens : 1. Responder imediato a um evento e 2. Possibilitar o uC entrar em modos de baixo gasto energético (`sleep modes`).
+
+Cada uC possui seus modos de baixo consumo energético, no caso do uC utilizado no curso são 4 modos distintos de operação, cada um com sua vantagem - desvantagem.
+
+- Active Mode
+
+> "Active mode is the normal running mode with the core clock running from the fast RC oscillator, the main crystaloscillator or the PLLA. The Power Management Controller can be used to adapt the core, bus and peripheral frequencies and to enable and/or disable the peripheral clocks."
+
+- Backup mode
+
+> "The purpose of Backup mode is to achieve the lowest power consumption possible in a system which is performing periodic wake-ups to perform tasks but not requiring fast startup time."
+
+- Wait mode
+
+> "The purpose of Wait mode is to achieve very low power consumption while maintaining the whole device in a powered state for a startup time of less than 10 us."
+
+- Sleep Mode
+
+> "The purpose of sleep mode is to optimize power consumption of the device versus response time. In this mode, only the core clock is stopped. The peripheral clocks can be enabled. The current consumption in this mode is application-dependent"
+
+> Mais informações na secção 6.6 do datasheet
+
+#### ASF
+
+Para termos acesso as funções da atmel que lidam com o sleep mode devemos adicionar a biblioteca no Atmel Studio :
+
+- `ASF -> ASF Wizard ->`
+
+Agora basta adicionar a biblioteca **Sleep manager (service)** ao projeto.
+
+Agora podemos usar as funções de low power, primeiramente iremos utilizar somente o modo : sleep mode via a chamada da função a seguir :
+
+``` c
+void main(void){ 
+  while(1){
+     pmc_sleep(SAM_PM_SMODE_SLEEP_WFI);
+      
+     ...
+ 
+  }
+}
+```
+
+Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt), essa função age como sendo "blocante" ou seja,  execução do código é interrompida nela até que uma interrupção "acorde" o uC.
+
+```diff
+- Faça esse exemplo entrar em modo sleep
+```
+
+# Código exemplo LCD
+
+Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina **06-PIO-IRQ-LCD**.
+
+
+```diff
+- Copiei a pasta do exemplo para o seu repositório da disciplina.
+- Com o nome: LCD-PIO-IRQ
+```
+
+Para detalhes desse exemplo, leia o [`README`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) disponível em sua página.
+
+> Agora comece modificando esse exemplo e inserindo a interrupção do botão da placa nele.
