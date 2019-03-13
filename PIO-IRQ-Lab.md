@@ -36,13 +36,7 @@ Mude a função que configura a interrupção do pino para operar em `PIO_IT_RIS
 
 ## Melhorando o exemplo
 
-Algumas boas práticas devem ser seguidas quando trabalhamos com interrupções.
-
-### [volatile](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword)
-
-Sempre que uma interrupção alterar uma variável global, essa deve possuir o 'pragma' (modificador) [`volatile`](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword). Exemplo: `volatile int valADC;`. Esse pragma serve para informar o compilador (no nosso caso GCC) que essa variável será modificada sem que ele saiba. 
-
-Compiladores são projetados para otimizar nosso código e remover trechos ou variáveis desnecessárias. Como a função de `Handler` (interrupção) nunca é chamada diretamente pelo programa, o compilador pode achar que essa função não vai ser executada nunca e pode optimizar a variável que nela seria atualizada (já que não é chamada diretamente!). 
+Vamos entender melhor e melhorar o código fornecido.
 
 ### IRQ - Keep it short and simple 
 
@@ -85,9 +79,15 @@ void main(void){
    }
   }
 }
-
 ```
 
+### [volatile](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword)
+
+Sempre que uma interrupção alterar uma variável global, essa deve possuir o 'pragma' (modificador) [`volatile`](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword). Exemplo: `volatile int valADC;`. Esse pragma serve para informar o compilador (no nosso caso GCC) que essa variável será modificada sem que ele saiba. 
+
+Compiladores são projetados para otimizar nosso código e remover trechos ou variáveis desnecessárias. Como a função de `Handler` (interrupção) nunca é chamada diretamente pelo programa, o compilador pode achar que essa função não vai ser executada nunca e pode optimizar a variável que nela seria atualizada (já que não é chamada diretamente!). 
+
+---------------
 
 Modifique o exemplo para trabalhar com flag. Note que será interessante criar um nova função chamada de `pisca_led()`, que será chamada para piscar o LED.
 
@@ -155,9 +155,13 @@ Uma vez chamada essa função o uC entrará em modo sleep WFI (WaitForInterrupt)
 |-------------------|
 | `Labs/OLED-PIO` |
 
-Copie o projeto localizado no repositório exemplos: [`same70-exemples/lcd-maxtouch-xplained-por-uart`](https://github.com/insper/same70-examples/tree/master/lcd-maxtouch-xplained-pro-uart) para a pasta do seu repositório da disciplina `Labs/OLED-PIO`.
+Copie o projeto localizado no repositório exemplos: [`SAME70-examples/Screens/OLED-Xplained-Pro-SPI/`](https://github.com/Insper/SAME70-examples/tree/master/Screens/OLED-Xplained-Pro-SPI/OLED-Xplained-Pro-SPI) para a pasta do seu repositório da disciplina `Labs/OLED-PIO`.
 
-Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado na placa) e incorporar o exemplo da interrupção aqui (vamos ampliar sua funcionalidade!). A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar. Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O LCD deverá exibir a frequência atual do led. **O código deve funcionar por interrupção nos botões** e sempre que possível, entrar em **sleep mode**.
+Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado na placa no **EXT1**) e incorporando o exemplo da interrupção aqui (vamos ampliar sua funcionalidade!).
+
+ A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar (via interrupção é claro). Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O OLED deverá exibir a frequência atual do LED. 
+
+- O código deve funcionar por interrupção nos botões** e sempre que possível, entrar em **sleep mode.
 
 A entrega final deve possuir as funcionalidades a seguir:
 
@@ -167,8 +171,13 @@ A entrega final deve possuir as funcionalidades a seguir:
   - Botão 2: para pisca LED
 - OLED deve exibir a frequência do LED
 - Entrar em `sleep mode` sempre que possível
+
 - Consumo medido da placa nos modos:
    - Piscando/ Parado
 - Diagrama de blocos que especifica quais periféricos e pinos foram usados no projeto e como cada pino é lido.
 
-> Muito simples para você? Faça os LEDs piscarem com o [TimerCounter](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/TC-RTC-IRQ/TC-RTC-IRQ)!
+ **Muito simples para você?** (Desafios)
+
+- Faça os LEDs piscarem com o [TimerCounter](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/TC-RTC-IRQ/TC-RTC-IRQ)!
+- Faça um gráfico temporal da frequência do LED
+- Entre em um modo de slep mais profundo
