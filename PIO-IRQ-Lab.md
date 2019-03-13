@@ -161,7 +161,7 @@ Iremos trabalhar com esse exemplo que configura o OLED (que deve ser conectado n
 
  A entrega final deve possuir três botões externo a placa que irão configurar a frequência na qual o LED irá piscar (via interrupção é claro). Um dos botões irá aumentar a frequência do piscar do LED e o outro irá diminuir a frequência que o LED irá piscar. O OLED deverá exibir a frequência atual do LED. 
 
-- O código deve funcionar por interrupção nos botões** e sempre que possível, entrar em **sleep mode.
+- O código deve funcionar por interrupção nos botões **e sempre que possível, entrar em sleep mode**.
 
 A entrega final deve possuir as funcionalidades a seguir:
 
