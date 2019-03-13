@@ -18,13 +18,13 @@ vantagens ao programador :
 4.  facilita a correlação entre o código e a documentação
 
 Nesse paradigma de programação define-se funções para determinados
-eventos e essas funções são acionadas quando o evento é detectado. As
+eventos e essas funções são executada quando um evento é detectado. As
 funções/eventos podem possuir diferentes níveis de prioridades, o que
 possibilita ao programador definir o que deve ser executado caso dois
 eventos ocorram simultaneamente.
 
 Por exemplo, podemos definir uma função que é acionada toda vez que
-chega um dado pela porta Ethernet, e outra função que é acionada toda
+chega um dado pela porta Ethernet, e outra função que é executada toda
 vez que um botão for pressionado, podemos também definir eventos
 periódicos, tais como : execute uma função a cada **X** segundos.
 
@@ -40,12 +40,12 @@ realizados pelo uC para eventos detectados pelos periféricos (no computador tam
 
 Podemos configurar o uC para que toda vez que um botão for pressionado
 (no nosso caso, mudança de HIGI par LOW) uma função (handler) seja
-chamada. Evitando a necessidade de checarmos pela mudança de estado no
+executada. Evitando a necessidade de checarmos pela mudança de estado no
 while(1). Isso abre portas para uma série de otimizações sendo uma da
 principal a questão energética.
 
 O estilo de programação que fica checando por uma mudança é chamado de
-*polling*, o mesmo utilizado nos exemplos realizados até agora :
+**polling**, o mesmo utilizado nos lab realizados até agora:
 
 ``` c
 while(1){
@@ -65,12 +65,12 @@ while(1){
 };
 ```
 
-Nesse exemplo de código fica-se constantemente checando por alterações
+Nesse código fica-se constantemente checando por alterações
 no registrador do PIO responsável pelo botão a fim de decidirmos se o
 LED ficará acesso ou apagado. O CORE está constantemente trabalhando a
-fim de executar essas operações, o que ele faz constantemente é :
+fim de executar essas operações, o que ele faz constantemente é:
 
-1.  busca o valor do registrador **PIO\_PDSR**
+1.  busca o valor do registrador `PIO_PDSR`
 
 2.  aplica a máscara ao valor
 
@@ -133,15 +133,15 @@ Exceções
 ========
 
 Exceções [^2] são eventos que causam uma mudança no fluxo de execução do
-programa, que quando ocorridas levam a unidade de processamento a
-executar uma parte específica do código chamada de : *exception
-handler*. Depois do término da execução da exceção o programa principal
+programa, quando ocorridas levam a unidade de processamento a
+executar uma parte específica do código chamada de : **exception
+handler**. Depois do término da execução da exceção o programa principal
 volta a ser executado normalmente.
 
 ![Fontes de exceções](imgs/PIO-IRQ/nvic_core.png)
 
 O hardware responsável por gerenciar as exceções no ARM é chamado de
-*Nested vectored interrupt controller* (NVIC). O NVIC pode suportar de 1
+**Nested vectored interrupt controller** (NVIC). O NVIC pode suportar de 1
 à 240 diferentes exceções, sendo elas classificadas basicamente em
 quatro grupos :
 
@@ -155,7 +155,7 @@ quatro grupos :
 
 Exceções numeradas de -15 até -1 são consideradas exceções do sistema (reset,
 overflow, bus fault, \...), exceções de número superior a 15 são
-consideradas interrupções. No CortexM não existe exceção 0.
+consideradas interrupções. No CortexM não existe exceção 0 (quem executa nesse nível é o `main`)
 
 Exemplos
 --------
@@ -182,8 +182,8 @@ acontece :
 
 2.  O processador suspende a execução do código;
 
-3.  O processador executa o serviço de rotina da interrupção (*Interrupt
-    Service Routine* - ISR );
+3.  O processador executa o serviço de rotina da interrupção (**Interrupt
+    Service Routine** - ISR );
 
 4.  O processador retoma a execução do código para o estado anterior da
     interrupção acontecer.
@@ -205,17 +205,18 @@ Quando duas interrupções acontecem (não necessariamente simultaneamente)
 o NVIC verificará qual é a de maior prioridade e a executará primeiro,
 após sua execução é chamada o ISR da interrupção de menor prioridade.
 
-A Fig. a seguir ilustra o que acontece quando uma interrupção é
+A figura a seguir ilustra o que acontece quando uma interrupção é
 ativada quando um sistema operacional está em uso, nesse caso existem
-dois tipos distintos de interrupção : IRQ e FIQ (*Fast Interruption
-Routine*).
+dois tipos distintos de interrupção : IRQ e FIQ (**Fast Interruption
+Routine**).
 
 ![Ilustração do fluxo de interrupção](imgs/PIO-IRQ/flow.png)
+
 Interrupt Requests - IRQ
 ------------------------
 
 As interrupções do tipo IRQs, geradas pelos periféricos são
-\"mascaradas\", ou seja, devemos ativar em em um registrador () quais
+"mascaradas", ou seja, devemos ativar em em um registrador (de configuração do CORE) quais
 serão as interrupções que estarão ativas.
 
 Além de ativarmos a interrupção do periférico específico, precisamos
@@ -286,8 +287,8 @@ Para uma interrupção ser aceita, devemos ter o seguinte cenário :
 Software - CMSIS
 ================
 
-Utilizaremos as funções definidas no *Cortex Microcontroller Software
-Interface Standard* (CMSIS) [^3] para configurar o NVIC e o CORE, essas
+Utilizaremos as funções definidas no **Cortex Microcontroller Software
+Interface Standard** (CMSIS) [^3] para configurar o NVIC e o CORE, essas
 funções são de uso geral do ARM Cortex e são independentes do fabricante
 (Atmel, Texas, ...).
 
@@ -387,7 +388,6 @@ operação dessa parte do PIO :
 > even if some read accesses in PIO\_ISR are performed.
 
 ![Detecção de eventos *SAME70 Datasheet*](imgs/PIO-IRQ/eventDetector.png)
-
 
 [^1]: <https://en.wikipedia.org/wiki/Event-driven_programming>
 
