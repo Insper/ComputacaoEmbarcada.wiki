@@ -30,3 +30,7 @@
 ##### LAB 2
   - [Teoria](PIO-Driver-Teoria)
   - [Lab](PIO-Driver-Lab) 
+
+##### LAB 3
+  - [Teoria](PIO-IRQ)
+  - [Lab](PIO-IRQ-Lab) 
