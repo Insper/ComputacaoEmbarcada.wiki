@@ -20,17 +20,17 @@
 
  - [Introdução](Introducao)
 
-##### LAB 1 
+##### LAB 1 - Digital I/O
 
   - [Teoria](IOs)
   - [Lab](IOs-Lab) 
   - [Perguntas](IOs-Perguntas) 
   - [Dicas](IOs-Dicas)
 
-##### LAB 2
+##### LAB 2 - PIO Driver
   - [Teoria](PIO-Driver-Teoria)
   - [Lab](PIO-Driver-Lab) 
 
-##### LAB 3
+##### LAB 3 - PIO IRQ
   - [Teoria](PIO-IRQ)
   - [Lab](PIO-IRQ-Lab) 
