@@ -2,15 +2,14 @@
 |-------------------|
 | `Labs/PIO-IRQ` |
 
-- Ao final da aula: 
-    - [ ] Modificar exemplo para trabalhar com flags
-    - [ ] Entrar em sleep mode
-    - [ ] Integrar exemplo `PIO-IRQ` no exemplo do `OLED`
-    - [ ] Configurar 3 novos botões externos a placa em modo leitura
-    - [ ] Configurar 3 novos callbacks nesses botões
-    - [ ] Implementar lógica de controle da frequência do LED
-    - [ ] Exibir no LCD a frequência do LED
-
+- LAB PIO IRQ: 
+    1. Executa exemplo e entende exemplo `PIO-IRQ`
+    1. Modificar exemplo para trabalhar com `flag`
+    1. Entrar em `sleep mode`
+    1. Integrar exemplo `PIO-IRQ` no exemplo do `OLED`
+    1. Configurar 3 novos botões externos a placa em modo leitura e com interrupção
+    1. Implementar lógica de controle da frequência do LED
+    1. Exibir no LCD a frequência do LED
 
 # Laboratório
 
@@ -21,7 +20,7 @@ O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-e
 + seu repositório.
 ```
 
-- **Leia o [README](https://github.com/Insper/SAME70-examples/blob/master/Perifericos-uC/PIO-IRQ/README.md) desse exemplo!**
+**Leia o [README](https://github.com/Insper/SAME70-examples/blob/master/Perifericos-uC/PIO-IRQ/README.md) desse exemplo!**
 
 ```diff
 + Execute o exemplo na placa!
