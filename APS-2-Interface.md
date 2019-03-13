@@ -1,3 +1,5 @@
+![](https://storage.beko.co.uk/blomberg2018products/large/Blomberg_WashingMachine_LWF28441W_White_Display.jpg)
+
 - **Data: Até 12/4**
 
 > Não pode repetir a mesma dupla!
@@ -101,4 +103,11 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
     - um da rubrica C item faltando/ errado
 - I
     - mais de dois itens da rubrica C faltando/ errado
+
+
+# Inspirações 
+
+![](figs/APS-2/lavaroupas2.jpg)
+
+![](https://c8.alamy.com/comp/MF11G5/closeup-photo-of-washing-machine-digital-display-show-that-laundry-is-finished-MF11G5.jpg)
 
