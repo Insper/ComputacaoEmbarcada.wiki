@@ -117,7 +117,7 @@ Cada uC possui seus modos de baixo consumo energético, no caso do uC utilizado 
 
 > "The purpose of sleep mode is to optimize power consumption of the device versus response time. In this mode, only the core clock is stopped. The peripheral clocks can be enabled. The current consumption in this mode is application-dependent"
 
-> Mais informações na secção 6.6 do datasheet
+- Mais informações na secção 6.6 do datasheet
 
 #### ASF
 
