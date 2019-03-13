@@ -26,9 +26,23 @@ O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-e
 + Execute o exemplo na placa!
 ```
 
+### Bordas
+
+Mude a função que configura a interrupção do pino para operar em `PIO_IT_RISIG_EDGE`.
+
+```diff
++ Execute o exemplo na placa!
+```
+
 ## Melhorando o exemplo
 
-A seguir boas práticas que devem ser realizadas para melhor trabalharmos com interrupções.
+Algumas boas práticas devem ser seguidas quando trabalhamos com interrupções.
+
+### volatile
+
+Sempre que uma interrupção alterar uma variável global, essa deve possuir o 'pragma' (modificador) `volatile`. Exemplo: `volatile int valADC;`. Esse pragma serve para informar o compilador (no nosso caso GCC) que essa variável será modificada sem que ele saiba. Compiladores são feitos para analisar o código e remover trechos ou variáveis desnecessárias. 
+
+Como a função de Handler (interrupção) nunca é chamada diretamente pelo código, o compilador vai achar que essa função não vai ser executada nunca e pode optimizar a variável que nela seria atualizada. 
 
 ### IRQ - Keep it short and simple 
 
@@ -48,7 +62,7 @@ A solução a esse problema é sempre que possível devemos realizar o processam
 - `while(1)` zera `flag` (acknowledge) 
 
 ``` c
-volatile Bool but_flag = false;
+volatile Bool but_flag;
 
 void but_callBack(void){
  but_flag = true;
@@ -57,16 +71,16 @@ void but_callBack(void){
 void main(void){
   // ...
   // inicializacao
-  
+  Bool but_flag;
+
   while(1){
   
    // trata interrupção do botão
    if(but_flag){
      // código
-     // ..
-     // ..
+     // ...
      
-     // reseta flag
+     // zera flag
      but_flag = false;
    }
   }
