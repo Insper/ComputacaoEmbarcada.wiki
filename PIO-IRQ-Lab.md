@@ -40,9 +40,9 @@ Algumas boas práticas devem ser seguidas quando trabalhamos com interrupções.
 
 ### [volatile](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword)
 
-Sempre que uma interrupção alterar uma variável global, essa deve possuir o 'pragma' (modificador) [`volatile`](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword). Exemplo: `volatile int valADC;`. Esse pragma serve para informar o compilador (no nosso caso GCC) que essa variável será modificada sem que ele saiba. Compiladores são feitos para analisar o código e remover trechos ou variáveis desnecessárias. 
+Sempre que uma interrupção alterar uma variável global, essa deve possuir o 'pragma' (modificador) [`volatile`](https://barrgroup.com/Embedded-Systems/How-To/C-Volatile-Keyword). Exemplo: `volatile int valADC;`. Esse pragma serve para informar o compilador (no nosso caso GCC) que essa variável será modificada sem que ele saiba. 
 
-Como a função de Handler (interrupção) nunca é chamada diretamente pelo código, o compilador vai achar que essa função não vai ser executada nunca e pode optimizar a variável que nela seria atualizada. 
+Compiladores são projetados para otimizar nosso código e remover trechos ou variáveis desnecessárias. Como a função de `Handler` (interrupção) nunca é chamada diretamente pelo programa, o compilador pode achar que essa função não vai ser executada nunca e pode optimizar a variável que nela seria atualizada (já que não é chamada diretamente!). 
 
 ### IRQ - Keep it short and simple 
 
