@@ -1,5 +1,5 @@
 Em computação é comum a necessidade de realizar ações com base em
-eventos. Eventos podem ser classificados como internos e externos ao
+eventos. Eventos podem ser classificados como internos ou externos ao
 processador/microcontrolador. O término de um cálculo realizado por um
 dos núcleos de um processador multicore ou a detecção de um overflow de
 memória são exemplos eventos interno ao CORE (processador). Já a
@@ -26,20 +26,20 @@ eventos ocorram simultaneamente.
 Por exemplo, podemos definir uma função que é acionada toda vez que
 chega um dado pela porta Ethernet, e outra função que é acionada toda
 vez que um botão for pressionado, podemos também definir eventos
-periódicos, tais como : execute uma função a cada X\[s\].
+periódicos, tais como : execute uma função a cada **X** segundos.
 
 Embarcados
 ----------
 
-Em sistemas computacionais os eventos são em geral tratados pelo sistema
+Em computadores os eventos são em geral tratados pelo sistema
 operacional (OS) (linux/ windows, \....) porém em sistemas embarcados
 nem sempre possuímos um sistema operacional ou não podemos tolerar a
-latência entre a troca de contexto do SO. Existe para isso as
+latência entre a troca de contexto do OS. Existe para isso as
 interrupções de hardware, que são chamadas de funções (eventos)
-realizados pelo uC para eventos detectados pelos periféricos.
+realizados pelo uC para eventos detectados pelos periféricos (no computador também tem, mas o OS toma conta de tudo).
 
-Podemos configurar o uC para que toda vez que um botão seja pressionado
-(no nosso caso, mudança de 1 par 0) uma função (chamada de handler) seja
+Podemos configurar o uC para que toda vez que um botão for pressionado
+(no nosso caso, mudança de HIGI par LOW) uma função (handler) seja
 chamada. Evitando a necessidade de checarmos pela mudança de estado no
 while(1). Isso abre portas para uma série de otimizações sendo uma da
 principal a questão energética.
