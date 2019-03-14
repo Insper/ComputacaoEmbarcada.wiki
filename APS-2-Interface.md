@@ -1,4 +1,4 @@
-![](https://storage.beko.co.uk/blomberg2018products/large/Blomberg_WashingMachine_LWF28441W_White_Display.jpg)
+![](imgs/APS-2/lavaroupas1.jpg)
 
 - **Data: Até 12/4**
 
