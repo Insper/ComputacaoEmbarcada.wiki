@@ -107,17 +107,18 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
 
 # Inspirações 
 
-![](figs/APS-2/lavaroupas2.jpg)
 
-![](figs/APS-2/lavaroupas3.jpg)
+![](imgs/APS-2/lavaroupas2.jpg)
 
-![](figs/APS-2/lavaroupas4.jpg)
+![](imgs/APS-2/lavaroupas3.jpg)
 
-![](figs/APS-2/lavaroupas5.jpg)
+![](imgs/APS-2/lavaroupas4.jpg)
 
-![](figs/APS-2/lavaroupas6.jpg)
+![](imgs/APS-2/lavaroupas5.jpg)
 
-![](figs/APS-2/lavaroupas7.jpg)
+![](imgs/APS-2/lavaroupas6.jpg)
 
-![](figs/APS-2/lavaroupas8.png)
+![](imgs/APS-2/lavaroupas7.jpg)
+
+![](imgs/APS-2/lavaroupas8.png)
 
