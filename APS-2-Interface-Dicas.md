@@ -24,6 +24,8 @@ Você está perdido e não sabe como começar a APS? Vou tentar dar algumas dica
 5. Copie a pasta do `LCD-maxTouch-Switch-Toggle` para o repositório da APS
     - Ele servirá como base do desenvolvimento
 1. Busque por imagens na web para seus Icones e salve-os em uma pasta dentro do repositório (`icones`)
+    - https://thenounproject.com/
+    - https://medium.com/@101/the-best-free-icon-packs-26f36ddd732e
 1. Converta um dos icones para `.h` (documentando em `LCD-maXTouch-Images`) 
     - Desenhe o icone na tela do LCD (Vai dar uma motivada!, use o exemplo `LCD-maXTouch-Images`)
 1. Converta todos os outros icones para `.h`
