@@ -2,7 +2,7 @@ Você está perdido e não sabe como começar a APS? Vou tentar dar algumas dica
 
 1. Encontre um parceiro para a APS e crie um repositório git
 1. Estude os cenários e a rubrica
-1. Estude o [código fornecido](https://github.com/Insper/ComputacaoEmbarcada/blob/master/APS-2/) que define os ciclos
+1. Estude o [código](https://github.com/Insper/ComputacaoEmbarcada/blob/master/APS-2/) que define os ciclos
     - Entenda a estrutura do código!
 1. Prototipe uma interface no papel 
     - Com tamanho dos botões, icones e tudo mais! Vai facilitar muitooo o desenvolvimento.
