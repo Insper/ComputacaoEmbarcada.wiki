@@ -65,7 +65,6 @@ void but_callBack(void){
 void main(void){
   // ...
   // inicializacao
-  Bool but_flag;
 
   while(1){
   
