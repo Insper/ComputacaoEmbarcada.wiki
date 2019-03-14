@@ -28,7 +28,7 @@ O código exemplo [`SAME70-exemples/PIO-IRQ`](https://github.com/Insper/SAME70-e
 
 ### Bordas
 
-Mude a função que configura a interrupção do pino para operar em `PIO_IT_RISIG_EDGE`.
+Mude a função que configura a interrupção do pino para operar em `PIO_IT_RISE_EDGE`.
 
 ```diff
 + Execute o exemplo na placa!
