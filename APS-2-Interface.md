@@ -109,5 +109,15 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
 
 ![](figs/APS-2/lavaroupas2.jpg)
 
-![](https://c8.alamy.com/comp/MF11G5/closeup-photo-of-washing-machine-digital-display-show-that-laundry-is-finished-MF11G5.jpg)
+![](figs/APS-2/lavaroupas3.jpg)
+
+![](figs/APS-2/lavaroupas4.jpg)
+
+![](figs/APS-2/lavaroupas5.jpg)
+
+![](figs/APS-2/lavaroupas6.jpg)
+
+![](figs/APS-2/lavaroupas7.jpg)
+
+![](figs/APS-2/lavaroupas8.png)
 
