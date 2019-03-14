@@ -6,11 +6,13 @@ Você está perdido e não sabe como começar a APS? Vou tentar dar algumas dica
     - Entenda a estrutura do código!
 1. Prototipe uma interface no papel 
     - Com tamanho dos botões, icones e tudo mais! Vai facilitar muitooo o desenvolvimento.
-1. Estude os exemplos (`SAME70-examples/Screens/`) do LCD fornecidos na ordem apresentando a seguir (**estudar = entender e modificar o código**):
+1. Estude os exemplos  do LCD fornecidos na ordem apresentanda a seguir (**estudar = entender e modificar o código**) 
 
 ```diff
 + Divida entre a dupla
 ```
+
+`SAME70-examples/Screens/`:
 
 - [`LCD-maXTouch-Images`](https://github.com/Insper/SAME70-examples/tree/master/Screens/LCD-maXTouch-Images): Exemplo de como colocar uma imagem no LCD
     - **FAÇA: baixe um ICONE da web, converta para o `.h` e exiba no LCD**
