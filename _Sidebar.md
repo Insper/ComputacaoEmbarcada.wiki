@@ -35,3 +35,8 @@
   - [Teoria](PIO-IRQ)
   - [Lab](PIO-IRQ-Lab) 
   - [Perguntas](PIO-IRQ-Perguntas)
+
+##### LAB 4 - TickTack
+  - [Lab](TickTack-Lab) 
+  - [Perguntas](TickTack-Perguntas)
+
