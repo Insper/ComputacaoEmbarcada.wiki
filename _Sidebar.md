@@ -15,6 +15,7 @@
 
 - [APS 1 - Musical ](APS-1-Musical)
 - [APS 2 - IHM](APS-2-Interface)
+    - [Dicas](APS-2-Interface-Dicas)
 
 ## Labs
 
