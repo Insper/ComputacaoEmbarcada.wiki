@@ -100,6 +100,7 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
 (um item)
    - Cria dinamicamente o menu com base no arquivo `.h`
    - Interface possui animações 
+
 (obrigatório)
    - Todos issues que forem abertos no feedback devem ser resolvidos (com aprovação de um professor)
  
