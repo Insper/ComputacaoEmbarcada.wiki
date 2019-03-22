@@ -87,14 +87,22 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
 
 ## Rubrica
 
+
+
+- A+
+   - Possibilita usuário salvar configuração customizada (cenário `#4`) mesmo após perda de energia.
+
 - A
-(um item extra)
+   - Satisfaz cenário `#4`
+      - possibilita usuário salvar customização
+
+- B 
+(um item)
+   - Cria dinamicamente o menu com base no arquivo `.h`
    - Interface possui animações 
-   - Possibilita usuário salvar configuração  customizada (cenário `#4`)
-     - e2prom/ flash
-- B
-    - Satisfaz cenário `#4`, ou:
-    - Cria dinamicamente o menu com base no arquivo `.h`
+(obrigatório)
+   - Todos issues que forem abertos no feedback devem ser resolvidos (com aprovação de um professor)
+ 
 - C
     - Satisfaz cenários `#1`, `#2` e `#3`
     - Interface *LCD touch*
