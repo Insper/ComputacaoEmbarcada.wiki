@@ -97,12 +97,11 @@ Vocês devem apresentar junto com o projeto (código) um vídeo simulando os cen
       - possibilita usuário salvar customização
 
 - B 
-(um item)
-   - Cria dinamicamente o menu com base no arquivo `.h`
-   - Interface possui animações 
-
-(obrigatório)
-   - Todos issues que forem abertos no feedback devem ser resolvidos (com aprovação de um professor)
+   - (um item)
+       - Cria dinamicamente o menu com base no arquivo `.h`
+       - Interface possui animações 
+   - (obrigatório)
+       - Todos issues que forem abertos no feedback devem ser resolvidos (com aprovação de um professor)
  
 - C
     - Satisfaz cenários `#1`, `#2` e `#3`
