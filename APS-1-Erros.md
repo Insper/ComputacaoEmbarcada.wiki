@@ -2,7 +2,7 @@
 
 Só usar variável global quando REALMENTE necessário! 
 
-Se a variável é utilizada somente no escopo de uma função (por exemplo no `main()` ela não deveria ser definida como global (definida fora de função).
+Se a variável é utilizada somente no escopo de uma função (por exemplo no `main()`) ela não deveria ser definida como global (definida fora de função).
 
 Leia para entender! https://betterembsw.blogspot.com/2014/06/minimize-use-of-global-variables.html"
 	
@@ -30,7 +30,7 @@ Exemplo:
 .....
 ```
 
-Tudo isso poderia ter ido para um .h e você daria `#include` depois! no main.c. O código ficaria muito mais 'limpo'
+Tudo isso poderia ter ido para um `.h` e você daria `#include` depois! no `main.c`. O código ficaria muito mais 'limpo'
 
 https://www.quora.com/What-is-include-lib-h
 
@@ -79,8 +79,34 @@ variáveis alteradas de interrupções devem receber o pragma de volatile. Exe:
 volatile int play;
 ```
 
-Passar pino e pio	Essa função poderia ficar "melhor" se fosse independente do pino, poderia receber como parâmetro o PIO e a MASK. 
+#### Passar PINO e PIO
 
+Essa função poderia ficar "melhor" se fosse independente do pino, poderia receber como parâmetro o PIO e a MASK. 
+
+Exemplo: 
+
+```c
+void buzz(long frequency, long length) {
+  long delayValue = 1000000 / frequency / 2; // calculate the delay value between transitions
+  long numCycles = frequency * length / 1000; // calculate the number of cycles for proper timing	
+  for (long i = 0; i < numCycles; i++) {     
+    pio_set(PIOA, BUZZER_PIO_IDX_MASK);      // Coloca 1 no pino BUZZER
+    delay_us(delayValue);                    // wait for the calculated delay value
+    pio_clear(PIOA, BUZZER_PIO_IDX_MASK);    // Coloca 0 no pino do BUZZER
+    delay_us(delayValue);                    // wait again or the calculated delay value
+   }
+}
+```
+
+Poderia virar algo como:
+
+```c
+void buzz(long frequency, long length, PIO *pio, int mask) {
+ ...
+ for (long i = 0; i < numCycles; i++) {     
+    pio_set(pio, mask);      // Coloca 1 no pino BUZZER
+    ...
+```
 ------------------
 
 #### comentários ajudam!
