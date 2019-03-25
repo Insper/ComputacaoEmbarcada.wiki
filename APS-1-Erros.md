@@ -67,7 +67,19 @@ switch (musica)
 
 #### Usar #defines
 
-Tente sempre usar os #defines, eles facilitam a portabilidade do código. Nesse caso se você quiser mudar o pino que controla os LEDs vai precisar mudar no código também (um desavisado como eu iria mudar só o #define)
+Tente sempre usar os `#defines`, eles facilitam a portabilidade do código. Nesse caso se você quiser mudar o pino que controla os LEDs vai precisar mudar no código também (um desavisado como eu iria mudar só o  `#define`).
+
+Exemplo:
+
+```c
+    pio_set(PIOA, 1<<8);      // Coloca 1 no pino BUZZER
+```
+
+Mudar para:
+
+```c
+    pio_set(BUZZER_PIO, BUZZER_PIO_IDX_MASK);      // Coloca 1 no pino BUZZER
+```
 	
 ------------------
 
