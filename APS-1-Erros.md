@@ -1,6 +1,8 @@
 #### variável global = perigo!!
 
-Só usar variável global quando REALMENTE necessário! essa variável poderia estar no main().
+Só usar variável global quando REALMENTE necessário! 
+
+Se a variável é utilizada somente no escopo de uma função (por exemplo no `main()` ela não deveria ser definida como global (definida fora de função).
 
 Leia para entender! https://betterembsw.blogspot.com/2014/06/minimize-use-of-global-variables.html"
 	
