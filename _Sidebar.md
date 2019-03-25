@@ -14,6 +14,7 @@
 ## APS
 
 - [APS 1 - Musical ](APS-1-Musical)
+    - [Erros comus - feedback](APS-1-Erros)
 - [APS 2 - IHM](APS-2-Interface)
     - [Dicas](APS-2-Interface-Dicas)
 
