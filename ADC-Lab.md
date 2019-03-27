@@ -6,7 +6,7 @@ Código base **SAME70-Examples**:
 
 | SAME70-examples |
 |-----------------|
-| `Perifericos-uC/ADC-Temperatura` |
+| [`Perifericos-uC/ADC-Temperatura`](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/ADC-Temperatura) |
 
 Copiar para:
 
@@ -34,7 +34,7 @@ O código exemplo [`SAME70-exemples/Perifericos-uC/ADC-Temperatura`](https://git
 + seu repositório.
 ```
 
-**Leia o [README](https://github.com/Insper/SAME70-examples/blob/master/Perifericos-uC/ADC-Temperatur/README.md) desse exemplo!**
+**Leia o [README](https://github.com/Insper/SAME70-examples/tree/master/Perifericos-uC/ADC-Temperatura) desse exemplo!**
 
 ```diff
 + Execute o exemplo na placa!
