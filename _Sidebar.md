@@ -42,3 +42,5 @@
   - [Lab](TickTack-Lab) 
   - [Perguntas](TickTack-Perguntas)
 
+##### LAB 5 - ADC
+  - [Lab](ADC-Lab) 
