@@ -10,6 +10,10 @@
   - [Controle](Projeto-1-Controle)
   - [Vending Machine](Projeto-1-Vending-Machine)
   - [Entregas](Projeto-1-Entregas)
+
+## Avaliações
+
+- [AV1-Quiz](AV1-Quiz) / [AV1-Prática](AV1-Pratica)
    
 ## APS
 
