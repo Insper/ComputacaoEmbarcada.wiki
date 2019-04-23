@@ -10,7 +10,7 @@
   - [🎮 Controle](Projeto-1-Controle)
   - [🏧 Vending Machine](Projeto-1-Vending-Machine)
   - [Entregas](Projeto-1-Entregas)
-- [Projeto 2](Projeto-2---Descrição)
+- [Projeto 2](Projeto-2--Descricao)
 
 ## Avaliações
 
