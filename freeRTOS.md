@@ -1,0 +1,1 @@
+Ler capítulo 2 do Livro de Jean J. Labrosse - µC/OS-II 2nd Edition - Micrium Documentation - The Real Time Kernel, disponível para [download](https://doc.micrium.com/download/attachments/10753158/100-uC-OS-II-002.pdf)
