@@ -12,13 +12,13 @@ O sistema operacional a ser utilizado é o [FreeRtos (www.freertos.org)](http://
 - [ ] Criar o exemplo via AtmelStudio
 - [ ] Controlar a tarefa piscaled via interrupção do botão
     - [ ] Via semáforo 
-- Deve reproduzir o comportamento do TickTack 
+- [ ] Reproduzir Lab do ticktack:
     - [ ] Adicionar o RTC para gerar a cadência (1 minuto)
     - [ ] Uma tarefa para controlar cada LED
-    - [ ] Um call back por botão
+    - [ ] Um callback por botão
     - [ ] Um semáforo por botão
 
-# Exemplo - Walk-through
+# Tutorial
 
 (45 minutos)
 
