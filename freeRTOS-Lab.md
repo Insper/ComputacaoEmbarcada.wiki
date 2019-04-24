@@ -413,7 +413,8 @@ xSemaphoreGiveFromISR(...);
 
 ## Piscar
 
-Modifique a task e faça o LED piscar 5x antes toda vez que o botão for pressionado.
+Modifique a task e faça o LED piscar 5x antes toda vez que o botão for pressionado, utilizando a função       
+[`vTaskDelay()`](https://www.freertos.org/a00127.html).
 
 # Entrega Final
 
