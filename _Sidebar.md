@@ -27,6 +27,28 @@
 
  - [Introdução](Introducao)
 
+##### LAB 6 - RTOS
+  - [Teoria](freeRTOS)
+  - [Lab](freeRTOS-Lab) 
+  
+##### LAB 5 - ADC
+  - [Lab](ADC-Lab) 
+
+##### LAB 4 - TickTack
+  - [Lab](TickTack-Lab) 
+  - [Perguntas](TickTack-Perguntas)
+
+##### LAB 3 - PIO IRQ
+  - [Teoria](PIO-IRQ)
+  - [Lab](PIO-IRQ-Lab) 
+  - [Perguntas](PIO-IRQ-Perguntas)
+
+##### LAB 2 - PIO Driver
+  - [Teoria](PIO-Driver-Teoria)
+  - [Lab](PIO-Driver-Lab) 
+
+
+
 ##### LAB 1 - Digital I/O
 
   - [Teoria](IOs)
@@ -34,18 +56,4 @@
   - [Perguntas](IOs-Perguntas) 
   - [Dicas](IOs-Dicas)
 
-##### LAB 2 - PIO Driver
-  - [Teoria](PIO-Driver-Teoria)
-  - [Lab](PIO-Driver-Lab) 
 
-##### LAB 3 - PIO IRQ
-  - [Teoria](PIO-IRQ)
-  - [Lab](PIO-IRQ-Lab) 
-  - [Perguntas](PIO-IRQ-Perguntas)
-
-##### LAB 4 - TickTack
-  - [Lab](TickTack-Lab) 
-  - [Perguntas](TickTack-Perguntas)
-
-##### LAB 5 - ADC
-  - [Lab](ADC-Lab) 
