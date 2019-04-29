@@ -8,9 +8,11 @@ Um sistema embarcado de coleta e transmissão de dados via wifi (data logger)
 
 ### Hardware
 
-Será utilizado um módulo [`WINC1500`](https://www.microchip.com/wwwproducts/en/ATWINC1500) como placa de rede wifi do nosso uC. Mais informações no documentos: 
+Será utilizado um módulo [`WINC1500`](https://www.microchip.com/wwwproducts/en/ATWINC1500) como placa de rede wifi do nosso uC. Pegar hardware com o Marco, no Lab de Arquitetura de Computadores.
 
-- [WINC1500](APS-3-WINC)
+Mais informações na página: 
+
+- [WINC1500](APS-3-WINC) 
 
 # Descrição
 
