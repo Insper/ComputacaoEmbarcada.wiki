@@ -12,7 +12,7 @@ Será utilizado um módulo [`WINC1500`](https://www.microchip.com/wwwproducts/en
 
 Mais informações na página: 
 
-- [WINC1500](APS-3-WINC) 
+- [WINC1500 por onde começar?](APS-3-WINC) 
 
 # Descrição
 
