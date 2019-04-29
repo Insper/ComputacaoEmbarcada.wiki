@@ -12,13 +12,13 @@ O sistema operacional a ser utilizado é o [FreeRtos (www.freertos.org)](http://
 - [ ] Criar o exemplo via AtmelStudio
 - [ ] Controlar a tarefa piscaled via interrupção do botão
     - [ ] Via semáforo 
-- Deve reproduzir o comportamento do TickTack 
+- [ ] Reproduzir Lab do ticktack:
     - [ ] Adicionar o RTC para gerar a cadência (1 minuto)
     - [ ] Uma tarefa para controlar cada LED
-    - [ ] Um call back por botão
+    - [ ] Um callback por botão
     - [ ] Um semáforo por botão
 
-# Exemplo - Walk-through
+# Tutorial
 
 (45 minutos)
 
@@ -276,9 +276,9 @@ Com isso podemos controlar o modo sleep na função `vApplicationIdleHook`.
 
 --- 
  
-Devemos entrar em um modo de sleep que o timer utilizado pelo tick consiga ainda acordar a CPU executar, caso contrário o RTOS não irá operar corretamente já que o escalonador não será chamado. O timer usado pelo escalonador é o [System Timer, SysTick](http://infocenter.arm.com/help/topic/com.arm.doc.dui0552a/Babieigh.html).
+Note que devemos entrar em um modo de sleep que o timer utilizado pelo tick consiga ainda acordar a CPU executar, caso contrário o RTOS não irá operar corretamente já que o escalonador não será chamado. O timer usado pelo escalonador é o [System Timer, SysTick](http://infocenter.arm.com/help/topic/com.arm.doc.dui0552a/Babieigh.html).
 
-#  API - Comunicação entre task / irq
+#  API - Comunicação entre task / IRQ
 
 (30 minutos)
 
@@ -294,16 +294,88 @@ Uma das principais vantagens de usar um sistema operacional é o de usar ferrame
 
 [5] : https://www.freertos.org/Embedded-RTOS-Binary-Semaphores.html
 
-## Semaphore
+# Botão / semaphore
 
 Iremos implementar um semáforo para comunicação entre o callback do botão e a tarefa que faz o controle do LED, o callback do botão irá liberar o semáforo para a tarefa do LED executar em um formato: produtor-consumidor.
 
 ![Semáforo](imgs/RTOS/semaforo.png)
 
+Inclua o código a seguir no seu projeto (modifique a função `task_led`)
 
-- Utilize como suporte o exemplo em: https://www.freertos.org/a00122.html
+ - Consulta: [xSemaphoreGiveFromISR](https://www.freertos.org/a00124.html)
 
+```c
+/** Semaforo a ser usado pela task led */
+SemaphoreHandle_t xSemaphore;
+
+/**
+ * callback do botao
+ * libera semaforo: xSemaphore
+ */
+void but_callback(void){
+	BaseType_t xHigherPriorityTaskWoken = pdFALSE;
+	printf("but_callback \n");
+	xSemaphoreGiveFromISR(xSemaphore, &xHigherPriorityTaskWoken);
+	printf("semafaro tx \n");
+}
+
+// Inicializa botao SW0 do kit com interrupcao
+void io_init(void)
+{
+  // Inicializa clock do periférico PIO responsavel pelo botao
+  pmc_enable_periph_clk(BUT_PIO_ID);
+
+  // Configura PIO para lidar com o pino do botão como entrada
+  // com pull-up
+  pio_configure(BUT_PIO, PIO_INPUT, BUT_IDX_MASK, PIO_PULLUP);
+
+  // Configura interrupção no pino referente ao botao e associa
+  // função de callback caso uma interrupção for gerada
+  // a função de callback é a: but_callback()
+  pio_handler_set(BUT_PIO,
+  BUT_PIO_ID,
+  BUT_IDX_MASK,
+  PIO_IT_FALL_EDGE,
+  but_callback);
+
+  // Ativa interrupção
+  pio_enable_interrupt(BUT_PIO, BUT_IDX_MASK);
+
+  // Configura NVIC para receber interrupcoes do PIO do botao
+  // com prioridade 4 (quanto mais próximo de 0 maior)
+  NVIC_EnableIRQ(BUT_PIO_ID);
+  NVIC_SetPriority(BUT_PIO_ID, 4); // Prioridade 4
+}
+
+
+/**
+ * \brief This task, when activated, make LED blink at a fixed rate
+ */
+static void task_led(void *pvParameters)
+{
+        /* We are using the semaphore for synchronisation so we create a binary
+        semaphore rather than a mutex.  We must make sure that the interrupt
+        does not attempt to use the semaphore before it is created! */
+	xSemaphore = xSemaphoreCreateBinary();
+
+        /* devemos iniciar a interrupcao no pino somente apos termos alocado
+           os recursos (no caso semaforo), nessa funcao inicializamos 
+           o botao e seu callback*/
+        io_init();
+
+	if (xSemaphore == NULL)
+		printf("falha em criar o semaforo \n");
+
+	for (;;) {
+		if( xSemaphoreTake(xSemaphore, ( TickType_t ) 500) == pdTRUE ){
+			LED_Toggle(LED0);
+		}
+	}
+}
+```
 --- 
+
+**Explicação:**
 
 Para implementarmos um semáforo precisamos primeiramente definir uma variável global que será utilizada pelo sistema operacional para definir o endereço desse semáforo (global):
 
@@ -327,7 +399,7 @@ xSemaphoreTake(xSemaphore, Tick);
 - xSemaphore  O semáforo a ser utilizado
 - Tick : timeout (em ticks) que a função deve liberar caso o semáforo não chegue. Se passado o valor 0, a função irá bloquear até a chegada do semáforo.
 
-Para liberarmos o semáforo devemos usar a função :
+Para liberarmos o semáforo devemos usar a função de dentro da interrupção/callback:
 
 ``` c
 xSemaphoreGiveFromISR(...);
@@ -335,28 +407,18 @@ xSemaphoreGiveFromISR(...);
 
 ---
 
-> Note o ISR no final da função, isso quer dizer que estamos liberando um semáforo de dentro de uma interrupção. Caso a liberação do semáforo não seja de dentro de uma interrupção, basta utilizar a função *xSemaphoreGive*
+> Note o ISR no final da função, isso quer dizer que estamos liberando um semáforo de dentro de uma interrupção. Caso a liberação do semáforo não seja de dentro de uma interrupção, basta utilizar a função `xSemaphoreGive`
 
 ![Semáforo](imgs/RTOS/semaforo2.png)
 
+## Piscar
 
-## Adicionando o botão
-
-Altere o conteúdo do arquivo `main.c` pelo fornecido no arquivo `main_semaphore.c`, que faz a criação e uso do semáforo na interrupção do botão e faz com que a task led seja executada somente quando liberada. 
-
-Interrupções devem possuir prioridade inferior ao do timer reservado para o tick (`sys_tick`), porém por algum motivo o RTOS está fazendo uma confusão quanto essas prioridades, iremos desabilitar essa verificação. Edite o arquivo de configuração `FreeRTOSConfig.h` e comente as linhas a seguir :
- 
-```c
-/* Normal assert() semantics without relying on the provision of an assert.h
-header file. */
-//#define configASSERT( x ) if( ( x ) == 0 ) { taskDISABLE_INTERRUPTS(); for( ;; ); }
-```
+Modifique a task e faça o LED piscar 5x antes toda vez que o botão for pressionado, utilizando a função       
+[`vTaskDelay()`](https://www.freertos.org/a00127.html).
 
 # Entrega Final
 
-```diff
-+  Usando a placa externa OLED faça com que cada LED pisque em uma frequência pré determinada e seu controle (parar de piscar) seja implementando em cada botão da placa. A entrega final deve possuir :
+-  Usando a placa externa OLED faça com que cada LED pisque em uma frequência pré determinada por um determinado tempo. A entrega final deve possuir :
    - Uma task para cada LED
-   - Um call back para cada botão
+   - Um callback para cada botão
    - Um semáforo para cada botão
-```
