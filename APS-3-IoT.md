@@ -1,0 +1,56 @@
+
+![](https://imgs.xkcd.com/comics/thermostat_2x.png)
+- https://xkcd.com/1912/
+
+- **Data: Até 17/5**
+
+Um sistema embarcado de coleta e transmissão de dados via wifi (data logger)
+
+# Descrição
+
+Nessa APS vocês deverão desenvolver um sistema embarcado e uma aplicação web que coleta alguns
+dados do mundo real e o envia para um servidor web. Esse envio será feito via uma conexão wifi (módulo conectado no kit de desenvolvimento) e deverá ser armazenado por um servidor desenvolvido por vocês e hospedado na web.
+
+Os dados devem possuir [timestamp](https://en.wikipedia.org/wiki/Timestamp) (TS) e para que ele represente um valor condizente, o sistema embarcado deve sincronizar a hora com o servido web. Além do TS, deve ser possível identificar a origem dos dados (imaginando um sistema com N dispositivos).
+
+O sistema embarcado deve satisfazer os seguintes requisitos:
+
+1. Coletar um dado analógico a cada 1s
+1. Coletar um dado digital sempre que seu valor mudar
+  - Ou na inicialização do sistema
+1. Os dados devem possuir timestamp
+1. O sistema embarcado deve sincronizar a hora com o servidor (uma vez ao dia e sempre que ligou)
+1. Os dados possuem um identificador único do dispositivo
+1. Usar RTOS
+
+## Rubrica
+ 
+- C
+  - Coletar e enviar para um servidor:
+    - Um valor analógico externo a placa (1s)
+    - Um valor digital externo a placa (1s)
+  - Dados devem possuir Timestamp
+  - Dados devem possuir identificados de dispositivo
+  - Embarcado deve sincronizar hora com server
+  - Aviso visual que dado foi enviado com sucesso
+  - Servidor hospedado nuvem
+  - Faz uso de RTOS
+- B 
+  - Envio dos dados a cada 10min
+    - dado analógico: continua coletando a cada 1s
+    - dado digital: só envia quando seu estado mudar
+  - Formatar dado para envio com json
+  - Forma fácil de configurar rede no dispositivo
+    - SDCARD/ UART/ `_provision_mode`
+  - Não perder dado se servidor não estiver disponível
+    - Caso não haja conexão com internet manter dado salvo 
+    - Enviar quando recuperado a conexão
+  - RTOS
+    - task para gerenciar leitura dos dados
+    - Envia dados para task wifi via maillbox
+- A 
+  - Segurança 
+      - Usar HTTPS, certificado HW e certificado server
+  - Powersave (tem que medir!)
+      - Wifi entra em sleepmode
+      - uC entra em sleepmode
