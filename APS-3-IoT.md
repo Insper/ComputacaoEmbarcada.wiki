@@ -1,8 +1,7 @@
-
-![](https://imgs.xkcd.com/comics/thermostat_2x.png)
-- https://xkcd.com/1912/
-
 - **Data: Até 17/5**
+
+![](https://live.staticflickr.com/4355/36802620122_fe3ca90fca_c.jpg)
+- https://www.flickr.com/photos/thinkgizmo/36802620122
 
 Um sistema embarcado de coleta e transmissão de dados via wifi (data logger)
 
