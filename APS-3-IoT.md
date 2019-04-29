@@ -22,17 +22,8 @@ Os dados devem possuir [timestamp](https://en.wikipedia.org/wiki/Timestamp) (TS)
 
 O sistema embarcado deve satisfazer os seguintes requisitos:
 
-1. Coletar um dado analógico a cada 1s
-1. Coletar um dado digital sempre que seu valor mudar
-  - Ou na inicialização do sistema
-1. Os dados devem possuir timestamp
-1. O sistema embarcado deve sincronizar a hora com o servidor (uma vez ao dia e sempre que ligou)
-1. Os dados possuem um identificador único do dispositivo
-1. Usar RTOS
-
-## Rubrica
+### Rubrica
  
-Deve gravar um vídeo demonstrando o funcionamento da APS (embarcado, servidor).
 
 - C
   - Coletar e enviar para um servidor:
@@ -63,3 +54,5 @@ Deve gravar um vídeo demonstrando o funcionamento da APS (embarcado, servidor).
       - Usar HTTPS, certificado HW e certificado server
   - Powersave (tem que medir!)
       - Wifi entra em sleepmode
+
+Deve gravar um vídeo demonstrando o funcionamento da APS (embarcado, servidor).
