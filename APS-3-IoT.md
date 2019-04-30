@@ -51,7 +51,7 @@ O sistema embarcado deve satisfazer os seguintes requisitos:
   - Não perder dado se servidor não estiver disponível
     - Caso não haja conexão com internet manter dado salvo até link ativo novamente
   - Segurança 
-      - Usar HTTPS, criando e usando certificado HW e certificado server
+      - Usar HTTPS, certificado HW e certificado server
   - Powersave (tem que medir!)
       - Wi-Fi entra em sleepmode
 
