@@ -16,6 +16,14 @@ O módulo possui configuração e acesso SPI:
 
 ![](imgs/APS-3/winc1500.png)
 
+## Rede
+
+```diff
+- Esse módulo não conecta na rede INSPER!
+```
+
+Vamos trabalhar com uma rede a parte criada para conexão de dispositivos móveis (no prédio 2, `Insper_IoT`. Na 404 os roteadores de robótica).
+
 ## Exemplos
 
 A seguir alguns exemplos pré formatados para trabalhar com o WINC1500, existem outros disponíveis no **examples** da Atmel/Microchip.
@@ -39,8 +47,11 @@ Essa demo lista os access points disponíveis e se conecta em uma pré configura
     - [Opções](https://github.com/Insper/SAME70-examples/blob/374ec8ee29b86e743dce75ce9c4b1a7886da6ef8/Comunicacao/Ethernet-lwIP-HTTP-DHCP/Ethernet-lwIP-HTTP-DHCP/src/ASF/common/components/wifi/winc1500/driver/include/m2m_types.h#L893)
 - `MAIN_WLAN_PSK`: Senha a ser utilizada na conexão
 
-```diff
-- Esse módulo não conecta na rede INSPER!
-```
+### `WIFI-Scanning-EXT1`
 
-Vamos trabalhar com uma rede a parte criada para conexão de dispositivos móveis (no prédio 2, `Insper_IoT`. Na 404 os roteadores de robótica).
+-  [`SAME70-examples/Comunicacao/WIFI-Scanning-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example`)
+
+Esse projeto contém dois projetos
+
+- [`python-server`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Servidor em python a ser acessado pelo embarcado
+- [`WIFI-get-example-EXTI`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Projeto que utiliza o WINC1500 
