@@ -40,7 +40,7 @@ Essa demo lista os access points disponíveis e se conecta em uma pré configura
     - [Opções](https://github.com/Insper/SAME70-examples/blob/374ec8ee29b86e743dce75ce9c4b1a7886da6ef8/Comunicacao/Ethernet-lwIP-HTTP-DHCP/Ethernet-lwIP-HTTP-DHCP/src/ASF/common/components/wifi/winc1500/driver/include/m2m_types.h#L893)
 - `MAIN_WLAN_PSK`: Senha a ser utilizada na conexão
 
-```
+```diff
 - Esse módulo não conecta na rede INSPER!
 ```
 
