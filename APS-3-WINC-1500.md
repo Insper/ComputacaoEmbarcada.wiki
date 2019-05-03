@@ -17,4 +17,24 @@ O módulo possui configuração e acesso SPI:
 
 ![](imgs/APS-3/winc1500.png)
 
+## Exemplos
+
+`SAME70-examples/Comunicacao/`
+
+### [WIFI-Scanning-EXT1
+
+- [WIFI-Scanning-EXT1](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1)
+
+Essa demo lista os access points disponíveis e se conecta em uma pré configurado. O acess point está configurado no arquivo [`main.h`](https://github.com/Insper/SAME70-examples/blob/cac6a3a51663cc144375f31cd57375e10a92aa7b/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1/src/main.h#L49):
+
+```
+/** Wi-Fi Settings */
+#define MAIN_WLAN_SSID        "Virus" /* < Destination SSID */
+#define MAIN_WLAN_AUTH        M2M_WIFI_SEC_WPA_PSK /* < Security manner */
+#define MAIN_WLAN_PSK         "1223334444" /* < Password for Destination SSID */
+```
+
+- `MAIN_WLAN_SSID`: Nome do acess point a ser conectado
+- `MAIN_WLAN_AUTH`: Segurança a ser utilizada, no caso WPA
+- `MAIN_WLAN_PSK`: Senha a ser utilizada na conexão
 
