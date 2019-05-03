@@ -23,6 +23,8 @@
 - [APS 2 - IHM](APS-2-Interface)
     - [Dicas](APS-2-Interface-Dicas)
 - [APS 3 - IoT](APS-3-IoT)
+    - [WINC1500](APS-3-WINC-1500)
+
 ## Labs
 
  - [Introdução](Introducao)
