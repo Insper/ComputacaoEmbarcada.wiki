@@ -19,11 +19,12 @@ O módulo possui configuração e acesso SPI:
 
 ## Exemplos
 
-`SAME70-examples/Comunicacao/`
+A seguir alguns exemplos pré formatados para trabalhar com o WINC1500, existem outros disponíveis no **examples** da Atmel/Microchip.
+
 
 ### `WIFI-Scanning-EXT1`
 
-- [WIFI-Scanning-EXT1](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1)
+- [`SAME70-examples/Comunicacao/WIFI-Scanning-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1)
 
 Essa demo lista os access points disponíveis e se conecta em uma pré configurado. O acess point está configurado no arquivo [`main.h`](https://github.com/Insper/SAME70-examples/blob/cac6a3a51663cc144375f31cd57375e10a92aa7b/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1/src/main.h#L49):
 
@@ -39,3 +40,8 @@ Essa demo lista os access points disponíveis e se conecta em uma pré configura
     - [Opções](https://github.com/Insper/SAME70-examples/blob/374ec8ee29b86e743dce75ce9c4b1a7886da6ef8/Comunicacao/Ethernet-lwIP-HTTP-DHCP/Ethernet-lwIP-HTTP-DHCP/src/ASF/common/components/wifi/winc1500/driver/include/m2m_types.h#L893)
 - `MAIN_WLAN_PSK`: Senha a ser utilizada na conexão
 
+```
+- Esse módulo não conecta na rede INSPER!
+```
+
+Vamos trabalhar com uma rede a parte criada para conexão de dispositivos móveis (no prédio 2, `Insper_IoT`. Na 404 os roteadores de robótica).
