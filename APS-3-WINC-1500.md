@@ -15,6 +15,6 @@ processing
 
 O módulo possui configuração e acesso SPI:
 
-![](/imgs/APS-3/winc1500.png)
+![](imgs/APS-3/winc1500.png)
 
 
