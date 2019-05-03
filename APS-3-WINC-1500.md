@@ -64,5 +64,9 @@ Você deve:
 1. Seu pc deve estar na mesma rede na qual o embarcado vai conectar
 1. Configurar o `main.h` do embarcado:
     - Rede
-    - IP servidor
+    - IP e porta do servidor (seu pc)
+```
+    #define MAIN_SERVER_PORT                    (5000)
+    #define MAIN_SERVER_NAME                    "192.168.77.44"
+```
 1. Programar e executar o firmware no uC
