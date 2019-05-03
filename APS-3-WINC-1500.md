@@ -1,3 +1,5 @@
+:construction: WORK IN PROGRESS :construction: 
+
 Utilizaremos o módulo WINC 1500 como 'placa' de rede wifi de nosso sistema embarcado, esse módulo é utilizado em diversos produtos tais como [Amazon Dot](https://mpetroff.net/2016/07/new-amazon-dash-button-teardown-jk29lp/). O módulo possui as seguintes características (extraído de [SmartConnect WINC1500](http://ww1.microchip.com/downloads/en/DeviceDoc/70005266B.pdf)):
 
 - **IEEE 802.11 b/g/n (1 x 1) for up to 72 Mbps**
@@ -51,7 +53,16 @@ Essa demo lista os access points disponíveis e se conecta em uma pré configura
 
 -  [`SAME70-examples/Comunicacao/WIFI-Scanning-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example`)
 
-Esse projeto contém dois projetos
+Esse projeto contém dois softwares:
 
 - [`python-server`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Servidor em python a ser acessado pelo embarcado
 - [`WIFI-get-example-EXTI`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Projeto que utiliza o WINC1500 
+
+Você deve:
+
+1. Executar o servidor python no seu pc
+1. Seu pc deve estar na mesma rede na qual o embarcado vai conectar
+1. Configurar o `main.h` do embarcado:
+    - Rede
+    - IP servidor
+1. Programar e executar o firmware no uC
