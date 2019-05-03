@@ -27,7 +27,7 @@ O módulo possui configuração e acesso SPI:
 
 Essa demo lista os access points disponíveis e se conecta em uma pré configurado. O acess point está configurado no arquivo [`main.h`](https://github.com/Insper/SAME70-examples/blob/cac6a3a51663cc144375f31cd57375e10a92aa7b/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1/src/main.h#L49):
 
-```
+```c
 /** Wi-Fi Settings */
 #define MAIN_WLAN_SSID        "Virus" /* < Destination SSID */
 #define MAIN_WLAN_AUTH        M2M_WIFI_SEC_WPA_PSK /* < Security manner */
