@@ -66,7 +66,7 @@ Você deve:
     - Rede
     - IP e porta do servidor (seu pc)
 ```c
-    #define MAIN_SERVER_PORT                    (5000)
-    #define MAIN_SERVER_NAME                    "192.168.77.44"
+#define MAIN_SERVER_PORT                    (5000)
+#define MAIN_SERVER_NAME                    "192.168.77.44"
 ```
 1. Programar e executar o firmware no uC
