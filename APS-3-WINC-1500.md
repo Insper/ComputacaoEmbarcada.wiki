@@ -64,6 +64,7 @@ Você deve:
 1. Seu pc deve estar na mesma rede na qual o embarcado vai conectar
 1. Configurar o `main.h` do embarcado:
     - Rede
+         - Similar ao `WIFI-Scanning-EXT1`
     - IP e porta do servidor (seu pc)
 ```c
 #define MAIN_SERVER_PORT                    (5000)
