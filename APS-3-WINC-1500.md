@@ -21,7 +21,7 @@ O módulo possui configuração e acesso SPI:
 
 `SAME70-examples/Comunicacao/`
 
-### [WIFI-Scanning-EXT1
+### `WIFI-Scanning-EXT1`
 
 - [WIFI-Scanning-EXT1](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-Scanning-EXT1/WIFI-Scanning-EXT1)
 
