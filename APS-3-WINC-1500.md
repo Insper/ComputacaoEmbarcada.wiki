@@ -51,9 +51,9 @@ Essa demo lista os access points disponíveis e se conecta em uma pré configura
 
 ### `WIFI-Scanning-EXT1`
 
--  [`SAME70-examples/Comunicacao/WIFI-Scanning-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example`)
+-  [`SAME70-examples/Comunicacao/WIFI-Scanning-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example)
 
-Esse projeto contém dois softwares:
+Esse projeto possui dois softwares:
 
 - [`python-server`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Servidor em python a ser acessado pelo embarcado
 - [`WIFI-get-example-EXTI`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-get-example/WIFI-get-example-EXTI): Projeto que utiliza o WINC1500 
@@ -71,3 +71,22 @@ Você deve:
 #define MAIN_SERVER_NAME                    "192.168.77.44"
 ```
 1. Programar e executar o firmware no uC
+
+### `WIFI-RTOS-get-example`
+
+-  [`SAME70-examples/Comunicacao/WIFI-RTOS-get-example`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-RTOS-get-example)
+
+Projeto com mesma funcionalidade que o anterior `WIFI-Scanning-EXT1`` porém encapsula a parte de conexão wifi em uma task do RTOS.
+
+### `WIFI-TCP-Socket-client-EXT1`
+
+-  [`SAME70-examples/Comunicacao/WIFI-TCP-Socket-client-EXT1`](https://github.com/Insper/SAME70-examples/tree/master/Comunicacao/WIFI-TCP-Socket-client-EXT1)
+
+Projeto que abre um socket entre um programa em python rodando no computador e o embarcado e possibilitando o controle dos LEDs da placa e a requisição do seu status.
+
+Esse projeto possui dois softwares:
+
+- `WIFI-TCP-Socket-client-EXT1`: firmware
+- `python-socket-Client`: Programa em python a ser executado no PC
+
+Deve seguir os mesmos passos do projeto 
