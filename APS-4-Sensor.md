@@ -35,5 +35,6 @@ O sensor a ser utilizado é o [SparkFun Atmospheric Sensor Breakout - BME280](ht
      - Exibe no OLED os dados quando em run mode 
      - Dados do SDCARD com correção de erro (CRC)
 - **A**
-     - O terminal de controle é realizado remotamente via WIFI
+     - O terminal de controle é realizado remotamente via Bluetooth / WIFI (A+)
      - Dados do SDCARD criptografados 
+
