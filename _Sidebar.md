@@ -24,6 +24,7 @@
     - [Dicas](APS-2-Interface-Dicas)
 - [APS 3 - IoT](APS-3-IoT)
     - [WINC1500](APS-3-WINC-1500)
+- [APS 4 - Sensor](APS-4-Sensor)
 
 ## Labs
 
