@@ -22,7 +22,7 @@ O sensor a ser utilizado é o [SparkFun Atmospheric Sensor Breakout - BME280](ht
     - TimeStamp dos dados
     - Salvar dados no SDCARD
     - Modos de operação:
-         1. run mode: Exibe coleta dados em tempo real
+         1. run mode: Exibe os dados coletados em tempo real
          2. record mode: Grava dados no SDCARD
          3. read mode: Lê dados do SDCARD 
      - Terminal configurações
