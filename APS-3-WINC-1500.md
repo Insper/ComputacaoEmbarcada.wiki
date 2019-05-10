@@ -33,13 +33,16 @@ Para acessar a rede `Inpser_IoT` com o WINC-1500 é necessário alterar o MAC do
 Abra o main.h e acrescente o trecho de código logo após o trecho abaixo
 
 ```diff
-#define MAIN_M2M_DEVICE_NAME "Mello"
-#define MAIN_MAC_ADDRESS {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}
-	
-static uint8_t gau8MacAddr[] = MAIN_MAC_ADDRESS;
-static uint8_t gacDeviceName[] = MAIN_M2M_DEVICE_NAME;
+/** Wi-Fi Settings */
+#define MAIN_WLAN_SSID                    "Virus_Alpha" /**< Destination SSID */
+#define MAIN_WLAN_AUTH                    M2M_WIFI_SEC_WPA_PSK /**< Security manner */
+#define MAIN_WLAN_PSK                     "1223334444" /**< Password for Destination SSID */
 
-+ Modifique a função init() incluindo as seguintes linhas de código.
++ #define MAIN_M2M_DEVICE_NAME "Mello"
++ #define MAIN_MAC_ADDRESS {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}
+	
++ static uint8_t gau8MacAddr[] = MAIN_MAC_ADDRESS;
++ static uint8_t gacDeviceName[] = MAIN_M2M_DEVICE_NAME;
 ```
 
 ## Exemplos
