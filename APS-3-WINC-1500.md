@@ -26,6 +26,10 @@ O módulo possui configuração e acesso SPI:
 
 Vamos trabalhar com uma rede a parte criada para conexão de dispositivos móveis (no prédio 2, `Insper_IoT`. Na 404 os roteadores de robótica).
 
+## MACs liberados na Rede Insper_IoT
+
+Para entrar na rede `Inpser_IoT`com o WINC-1500 é necessário alterar o MAC do módulo via software, para isso escolha um dos MACs [nessa lista](https://bit.ly/2TTef9Q) e coloque seu nome, indicando que esse MAC já está sendo utilizado.
+
 ## Exemplos
 
 A seguir alguns exemplos pré formatados para trabalhar com o WINC1500, existem outros disponíveis no **examples** da Atmel/Microchip.
