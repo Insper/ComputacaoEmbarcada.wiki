@@ -24,17 +24,19 @@ O sensor a ser utilizado é o [SparkFun Atmospheric Sensor Breakout - BME280](ht
     - Modos de operação:
          1. run mode: Exibe os dados coletados em tempo real
          2. record mode: Grava dados no SDCARD
-         3. read mode: Lê dados do SDCARD 
-     - Terminal configurações
+    - Terminal configurações
          1. Alterar modo de operação
-         1. Deve ser possível alterar a taxa de amostragem dos dados
-- **B**
+
+- **B (+2 itens)**
+- **A (+2 itens)**
      - Adiciona filtro passa baixas na leitura dos sinais (FIR)
      - Modo de operação extra:
           1. sleepMode: uC e BME280 devem entrar em sleepmode
+          1. read mode: Lê dados do SDCARD para o terminal
+     - Terminal configurações
+          1. Deve ser possível alterar a taxa de amostragem dos dados
      - Exibe no OLED os dados quando em run mode 
      - Dados do SDCARD com correção de erro (CRC)
-- **A**
      - O terminal de controle é realizado remotamente via Bluetooth / WIFI (A+)
      - Dados do SDCARD criptografados 
 
