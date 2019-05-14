@@ -15,7 +15,8 @@
 ## Avaliações
 
 - [AV1-Quiz](AV1-Quiz) / [AV1-Prática](AV1-Pratica)
-   
+- [AV2-Quiz](AV2-Quiz) / [AV2-Prática](AV2-Pratica)
+    - [Tela branca e outras coisinhas](AV2-Dicas)
 ## APS
 
 - [APS 1 - Musical ](APS-1-Musical)
