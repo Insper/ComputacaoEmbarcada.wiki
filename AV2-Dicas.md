@@ -16,10 +16,10 @@ A função exemplo de inicialização do *AFEC* está configurando a prioridade 
 
 ```c
 /* configura call back */
-afec_set_callback(AFEC0, AFEC_INTERRUPT_EOC_11,	AFEC_Temp_callback, 1);
-                                                                    ^
-                                                                    |
-                                                                prioridade
+- afec_set_callback(AFEC0, AFEC_INTERRUPT_EOC_11, AFEC_Temp_callback, 1);
++                                                                     ^
++                                                                     |
++                                                                 prioridade
 ```
 
 O que não pode, já que a prioridade está maior que a do `configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY`. **Lembre, no ARM quanto menor o valor maior a prioridade!**
@@ -54,12 +54,22 @@ Mesma coisa para o PIO, precisamos na hora de configurar uma interrupção no pi
   // Configura NVIC para receber interrupcoes do PIO do botao
   // com prioridade 4 (quanto mais próximo de 0 maior)
   NVIC_EnableIRQ(BUT_PIO_ID);
-  NVIC_SetPriority(BUT_PIO_ID, 4); // Prioridade 4
--                              ^
--                              | PRIORIDADE!
+- NVIC_SetPriority(BUT_PIO_ID, 4); // Prioridade 4
++                              ^
++                              | 
++                         PRIORIDADE!
 ```
 
+Dois problemas com esse código:
+1. A prioridade tem que ser maior que 4
+1. Configuramos a prioridade no NVIC após configurarmos a interrupção no pino
+    - Isso é ruim pois pode acontecer uma interrupção com a prioridade errada
 
+Solução é alterar a prioridade e configurar o NVIC antes de ativarmos a interrupção no pino.
 
+```c
+  NVIC_EnableIRQ(BUT_PIO_ID);
+  NVIC_SetPriority(BUT_PIO_ID, 5); 
 
-
+  pio_enable_interrupt(BUT_PIO, BUT_IDX_MASK);
+```
