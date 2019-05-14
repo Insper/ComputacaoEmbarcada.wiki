@@ -27,7 +27,7 @@ O que não pode, já que a prioridade está maior que a do `configLIBRARY_MAX_SY
 Solução:
 
 ```c
-afec_set_callback(AFEC0, AFEC_INTERRUPT_EOC_11,	AFEC_Temp_callback, 1);
+afec_set_callback(AFEC0, AFEC_INTERRUPT_EOC_11,	AFEC_Temp_callback, 5);
 ```
 
 ### PIO
