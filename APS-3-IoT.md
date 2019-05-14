@@ -25,16 +25,15 @@ O sistema embarcado deve satisfazer os seguintes requisitos:
 ### Rubrica
  
 
-- C
+- **C**
   - Coletar e enviar para um servidor:
     - Um valor analógico externo a placa (1s)
     - Um valor digital externo a placa (1s)
   - Dados devem possuir Timestamp
   - Dados devem possuir identificador de dispositivo
-  - Embarcado deve sincronizar hora com servidor Web
   - Servidor hospedado em nuvem
   - Faz uso de RTOS
-- B 
+- **B (3 itens)**
   - Envio dos dados a cada 5min
     - uC entra em sleepmode
     - dado analógico: continua coletando a cada 1s
@@ -47,12 +46,13 @@ O sistema embarcado deve satisfazer os seguintes requisitos:
   - RTOS
     - task para gerenciar leitura dos dados
     - Envia dados para task Wi-Fi via maillbox
-- A 
+  - Powersave (tem que medir!)
+      - Wi-Fi entra em sleepmode
+- **A  (1 item)**
+  - Embarcado deve sincronizar hora com servidor Web
   - Não perder dado se servidor não estiver disponível
     - Caso não haja conexão com internet manter dado salvo até link ativo novamente
   - Segurança 
       - Usar HTTPS, certificado HW e certificado server
-  - Powersave (tem que medir!)
-      - Wi-Fi entra em sleepmode
 
 Deve gravar um vídeo demonstrando o funcionamento da APS (embarcado, servidor).

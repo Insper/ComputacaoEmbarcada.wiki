@@ -421,6 +421,9 @@ Agora precisamos fazer a ponte entre o mundo externo e o firmware que será exec
 #define BUT_PIO_IDX_MASK (1u << BUT_PIO_IDX)
 ```
 
+
+//Seta o MAC sem checar se o MAC da placa é valido
+	m2m_wifi_set_mac_address(gau8MacAddr);
 ### Ativando o clock do PIO
 
 Com os defines "definidos" podemos ativar o clock do **PIO** que gerencia o pino, para isso insira na função de inicialização `init()` após a inicialização do LED:
