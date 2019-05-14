@@ -73,3 +73,19 @@ Solução é alterar a prioridade e configurar o NVIC antes de ativarmos a inter
 
   pio_enable_interrupt(BUT_PIO, BUT_IDX_MASK);
 ```
+
+## Semáforo 
+
+Você deve criar o semáforo antes de ser possível utilizar-lo (como escrita), o exemplo a seguir está errado:
+
+- Errado:
+```c
+  config_ADC_TEMP();
+  xQueue1 = xQueueCreate( 10, sizeof( uint ) ); 
+```
+
+- Certo:
+```c
+  xQueue1 = xQueueCreate( 10, sizeof( uint ) ); 
+  config_ADC_TEMP();
+```
