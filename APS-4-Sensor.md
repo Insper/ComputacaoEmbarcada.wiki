@@ -9,9 +9,7 @@ O sistema deve possuir um terminal (serial) na qual possibilite a um usuário fa
 
 O sensor a ser utilizado é o [SparkFun Atmospheric Sensor Breakout - BME280](https://www.sparkfun.com/products/13676), que possui uma interface SPI ou i2c para seu controle e leitura dos dados.
 
-## :construction: Rubricas
-
-:construction: pode ainda ser alterado! É apenas um prévia! :construction:
+##  Rubricas
 
 - **C**
     - RTOS
