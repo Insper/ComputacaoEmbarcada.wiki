@@ -25,8 +25,7 @@ O sensor a ser utilizado é o [SparkFun Atmospheric Sensor Breakout - BME280](ht
     - Terminal configurações
          1. Alterar modo de operação
 
-- **B (+2 itens)**
-- **A (+2 itens)**
+- **B (+2 itens)** /  **A (+2 itens)**
      - Adiciona filtro passa baixas na leitura dos sinais (FIR)
      - Modo de operação extra:
           1. sleepMode: uC e BME280 devem entrar em sleepmode
