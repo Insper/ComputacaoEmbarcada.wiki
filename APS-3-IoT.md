@@ -31,9 +31,10 @@ O sistema embarcado deve satisfazer os seguintes requisitos:
     - Um valor digital externo a placa (1s)
   - Dados devem possuir Timestamp
   - Dados devem possuir identificador de dispositivo
-  - Servidor hospedado em nuvem
+  - ~Servidor hospedado em nuvem~
   - Faz uso de RTOS
 - **B (3 itens)**
+  - **Servidor hospedado em nuvem**
   - Envio dos dados a cada 5min
     - uC entra em sleepmode
     - dado analógico: continua coletando a cada 1s
