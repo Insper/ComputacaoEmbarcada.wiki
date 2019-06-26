@@ -6,7 +6,7 @@
 | `Labs/TC-RTC-IRQ/` |
 
 - Parte 1: 
-    - [ ] Entra em sleep mode
+    - [X] Entra em sleep mode
     - [ ] Led pisca mais rápido
     - [ ] Pisca Pisca 
 - Parte 2:
